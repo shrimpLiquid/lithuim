@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "end_mod:block/zeilonic_crystal_brick_slab"
+    },
+    "type=top": {
+      "model": "end_mod:block/zeilonic_crystal_brick_slab_top"
+    },
+    "type=double": {
+      "model": "end_mod:block/zeilonic_crystal_brick_slab_full"
+    }
+  }
+}

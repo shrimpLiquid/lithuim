@@ -1,0 +1,2226 @@
+{
+  "mod_elements": [
+    {
+      "name": "ChorusWood",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_wood",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/ChorusWoodBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_wood.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_wood.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_wood.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_wood.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusLog",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_log",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/ChorusLogBlock.java",
+          "src/main/resources/assets/end_mod/models/block/chorus_log.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_log.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_log.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_log.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusPlanks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_planks",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/ChorusPlanksBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/chorus_planks.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_planks.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_planks.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_planks.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusLeaves",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_leaves",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/ChorusLeavesBlock.java",
+          "src/main/resources/assets/end_mod/models/item/chorus_leaves.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_leaves.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_leaves.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/chorus_stairs_inner.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_stairs.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_stairs.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_stairs.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusStairsBlock.java",
+          "src/main/resources/assets/end_mod/models/block/chorus_stairs_outer.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_slab.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_slab.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_slab.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_slab_top.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusSlabBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/chorus_slab.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_slab_full.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusFence",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_fence",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_post.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_fence.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_inventory.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_fence.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusFenceBlock.java",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_fence.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusFenceGate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_fence_gate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/blockstates/chorus_fence_gate.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_gate_wall_open.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_gate.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_gate_open.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_fence_gate.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_fence_gate.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_gate_wall.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusFenceGateBlock.java"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusPressurePlate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_pressure_plate",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_pressure_plate.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_pressure_plate_down.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusPressurePlateBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/chorus_pressure_plate.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_pressure_plate.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_pressure_plate.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusButton",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_button",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_button.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_button_inventory.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_button_pressed.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_button.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_button.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusButtonBlock.java",
+          "src/main/resources/assets/end_mod/models/item/chorus_button.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusWoodRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_wood_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_wood_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusPlanksLogRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_planks_log_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_planks_log_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusPlanksWoodRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_planks_wood_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_planks_wood_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusStairsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_stairs_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_stairs_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusSlabRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_slab_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_slab_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusFenceRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_fence_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_fence_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusFenceGateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_fence_gate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_fence_gate_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusPressurePlateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_pressure_plate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_pressure_plate_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusButtonRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_button_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_button_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusStickRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_stick_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/chorus_stick_recipe.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "BlockRightClick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_right_click",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/BlockRightClickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "StrippedChorusLog",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stripped_chorus_log",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/blockstates/stripped_chorus_log.json",
+          "src/main/resources/assets/end_mod/models/block/stripped_chorus_log.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/stripped_chorus_log.json",
+          "src/main/java/net/mcreator/endmod/block/StrippedChorusLogBlock.java",
+          "src/main/resources/assets/end_mod/models/item/stripped_chorus_log.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "StrippedChorusWood",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stripped_chorus_wood",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/StrippedChorusWoodBlock.java",
+          "src/main/resources/assets/end_mod/models/block/stripped_chorus_wood.json",
+          "src/main/resources/assets/end_mod/blockstates/stripped_chorus_wood.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/stripped_chorus_wood.json",
+          "src/main/resources/assets/end_mod/models/item/stripped_chorus_wood.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusDoor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_door",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_left_open.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_top_right.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_right_open.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_door.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_top_right_open.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_top_left.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_door.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_door.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_right.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_top_left_open.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_left.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusDoorBlock.java"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusTrapdoor",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_trapdoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/chorus_trapdoor.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusTrapdoorBlock.java",
+          "src/main/resources/assets/end_mod/models/block/chorus_trapdoor_top.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_trapdoor.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_trapdoor_open.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_trapdoor.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_trapdoor.json"
+        ]
+      },
+      "path": "~/wood"
+    },
+    {
+      "name": "ChorusForest",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_forest",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/worldgen/biome/chorus_forest.json"
+        ]
+      }
+    },
+    {
+      "name": "ChorusTree",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_tree",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_tree.json",
+          "src/main/java/net/mcreator/endmod/world/features/ChorusTreeFeature.java",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_tree.json",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_tree_biome_modifier.json"
+        ],
+        "has_nbt_structure": true
+      }
+    },
+    {
+      "name": "Gotoendprocedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gotoendprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/GotoendprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Gotoend",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gotoend",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/command/GotoendCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "ChorusTreeAdditionalGenerationCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_tree_additional_generation_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/ChorusTreeAdditionalGenerationConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ChorusGrassPlant",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_grass_plant",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_grass_plant_biome_modifier.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusGrassPlantBlock.java",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_grass_plant.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_grass_plant.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_grass_plant.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_grass_plant.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_grass_plant.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_grass_plant.json"
+        ]
+      }
+    },
+    {
+      "name": "ChorusGrass",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_grass",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/blockstates/chorus_grass.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusGrassBlock.java",
+          "src/main/resources/assets/end_mod/models/block/chorus_grass.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_grass.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_grass.json"
+        ]
+      }
+    },
+    {
+      "name": "ChorusDaisy",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_daisy",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/ChorusDaisyBlock.java",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_daisy_biome_modifier.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_daisy.json",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_daisy.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_daisy.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_daisy.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_daisy.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_daisy.json"
+        ]
+      }
+    },
+    {
+      "name": "GrimbleNaturalEntitySpawningCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grimble_natural_entity_spawning_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/GrimbleNaturalEntitySpawningConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ChorusSapplingBoneMealSuccessCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_sappling_bone_meal_success_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/ChorusSapplingBoneMealSuccessConditionProcedure.java"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "name": "ChorusSapplingOnBoneMealSuccess",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_sappling_on_bone_meal_success",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/ChorusSapplingOnBoneMealSuccessProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ChorusSappling",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_sappling",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/ChorusSapplingBlock.java",
+          "src/main/resources/assets/end_mod/models/block/chorus_sappling.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_sappling.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_sappling.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_sappling.json"
+        ]
+      }
+    },
+    {
+      "name": "GrimbleEntityVisualScale",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grimble_entity_visual_scale",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/GrimbleEntityVisualScaleProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Loot",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "loot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_leaves.json"
+        ]
+      }
+    },
+    {
+      "name": "CrystalPlains",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystal_plains",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/worldgen/biome/crystal_plains.json"
+        ]
+      }
+    },
+    {
+      "name": "CeravonicCrystalBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ceravonic_crystal_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/CeravonicCrystalBlockBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_block.json",
+          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_block.json"
+        ]
+      }
+    },
+    {
+      "name": "ZolticCrystalBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zoltic_crystal_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_block.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_block.json",
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_block.json",
+          "src/main/java/net/mcreator/endmod/block/ZolticCrystalBlockBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "ZeilonicCrystalBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zeilonic_crystal_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_block.json",
+          "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_block.json",
+          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBlockBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_block.json"
+        ]
+      }
+    },
+    {
+      "name": "FiolicCrystalBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fiolic_crystal_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_block.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/item/fiolic_crystal_block.json",
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBlockBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Ceravonic",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ceravonic_crystal",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal.json",
+          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal.json",
+          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal.json",
+          "src/main/java/net/mcreator/endmod/block/CeravonicBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "ZolticCrystal",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zoltic_crystal",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal.json",
+          "src/main/resources/assets/end_mod/models/item/zoltic_crystal.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal.json",
+          "src/main/java/net/mcreator/endmod/block/ZolticCrystalBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "ZielonicCrystal",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zielonic_crystal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/ZielonicCrystalBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/zielonic_crystal.json",
+          "src/main/resources/assets/end_mod/models/item/zielonic_crystal.json",
+          "src/main/resources/assets/end_mod/blockstates/zielonic_crystal.json",
+          "src/main/resources/assets/end_mod/models/block/zielonic_crystal.json"
+        ]
+      }
+    },
+    {
+      "name": "FiolicCrystal",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fiolic_crystal",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal.json",
+          "src/main/resources/assets/end_mod/models/item/fiolic_crystal.json",
+          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal.json",
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "CeravonicBlockValidPlacementCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ceravonic_block_valid_placement_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/CeravonicBlockValidPlacementConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Goop",
+      "type": "fluid",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goop",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/goop.json",
+          "src/main/java/net/mcreator/endmod/block/GoopBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/goop.json",
+          "src/main/java/net/mcreator/endmod/item/GoopItem.java",
+          "src/main/resources/assets/end_mod/models/item/goop_bucket.json",
+          "src/main/java/net/mcreator/endmod/fluid/GoopFluid.java",
+          "src/main/java/net/mcreator/endmod/fluid/types/GoopFluidType.java"
+        ]
+      }
+    },
+    {
+      "name": "Disolve",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disolve",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/damage_type/disolve.json"
+        ]
+      }
+    },
+    {
+      "name": "GoopedActiveTickCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gooped_active_tick_condition",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/GoopedActiveTickConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Gooped",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gooped",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/potion/GoopedMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "GoopMobplayerCollidesBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goop_mobplayer_collides_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/GoopMobplayerCollidesBlockProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Crystalgen",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalgen",
+      "metadata": {
+        "has_nbt_structure": true,
+        "files": [
+          "src/main/java/net/mcreator/endmod/world/features/CrystalgenFeature.java",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/crystalgen.json",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/crystalgen_biome_modifier.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/crystalgen.json"
+        ]
+      }
+    },
+    {
+      "name": "SmallCrystals",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "small_crystals",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/worldgen/placed_feature/small_crystals.json",
+          "src/main/java/net/mcreator/endmod/world/features/SmallCrystalsFeature.java",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/small_crystals_biome_modifier.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/small_crystals.json"
+        ]
+      }
+    },
+    {
+      "name": "CrystalAlaCrystal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystal_ala_crystal",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/CrystalAlaCrystalProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CeravonicCrystalBricks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ceravonic_crystal_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_bricks.json",
+          "src/main/java/net/mcreator/endmod/block/CeravonicCrystalBricksBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_bricks.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "ZolticCrystalBricks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zoltic_crystal_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks.json",
+          "src/main/java/net/mcreator/endmod/block/ZolticCrystalBricksBlock.java"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "ZeilonicCrystalBricks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zeilonic_crystal_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_bricks.json",
+          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBricksBlock.java",
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_bricks.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_bricks.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "FiolicCrystalBricks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fiolic_crystal_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/item/fiolic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_bricks.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_bricks.json",
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBricksBlock.java"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "Rctb",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rctb",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/rctb.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "Yctb",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "yctb",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/yctb.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "Gctb",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gctb",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/gctb.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "Bctb",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bctb",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/bctb.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "CeravonicCrystalStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ceravonic_crystal_stairs",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/CeravonicCrystalStairsBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_stairs_outer.json",
+          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_stairs_inner.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_stairs.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "ZolticCrystalStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zoltic_crystal_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_stairs_inner.json",
+          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_stairs.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_stairs.json",
+          "src/main/java/net/mcreator/endmod/block/ZolticCrystalStairsBlock.java",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_stairs_outer.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "ZeilonicCrystalStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zeilonic_crystal_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_stairs_outer.json",
+          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalStairsBlock.java",
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_stairs.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_stairs_inner.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "FiolicCrystalStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fiolic_crystal_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_stairs_inner.json",
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalStairsBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/item/fiolic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_stairs_outer.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "RbtS",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rbt_s",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/rbt_s.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "YbtS",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ybt_s",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/ybt_s.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "ChorusForestEnd",
+      "type": "endbiome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_forest_end",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Grimble",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grimble",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/client/renderer/GrimbleRenderer.java",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/grimble_biome_modifier.json",
+          "src/main/resources/assets/end_mod/models/item/grimble_spawn_egg.json",
+          "src/main/java/net/mcreator/endmod/entity/GrimbleEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "BottleOfGoop",
+      "type": "potion",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bottle_of_goop",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "CrystalPlainsEnd",
+      "type": "endbiome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystal_plains_end",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "YGtS",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "y_gt_s",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/y_gt_s.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "BbtS",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bbt_s",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/bbt_s.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "LithiumChunk",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lithium_chunk",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/item/lithium_chunk.json",
+          "src/main/java/net/mcreator/endmod/item/LithiumChunkItem.java"
+        ]
+      }
+    },
+    {
+      "name": "LiquidReaction",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "liquid_reaction",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/LiquidReactionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Lithuimblock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lithuimblock",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/LithuimblockBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/lithuimblock.json",
+          "src/main/resources/assets/end_mod/blockstates/lithuimblock.json",
+          "src/main/resources/assets/end_mod/models/block/lithuimblock.json",
+          "src/main/resources/assets/end_mod/models/item/lithuimblock.json"
+        ]
+      }
+    },
+    {
+      "name": "Hydrophobic",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hydrophobic",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/potion/HydrophobicMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "HydrophobicOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hydrophobic_on_effect_active_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/HydrophobicOnEffectActiveTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Hydrophobia",
+      "type": "potion",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hydrophobia",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "BrewLITH",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brew_lith",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/recipe/brewing/BrewLITHBrewingRecipe.java"
+        ]
+      }
+    },
+    {
+      "name": "LithuimOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lithuim_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/lithuim_ore.json",
+          "src/main/resources/assets/end_mod/blockstates/lithuim_ore.json",
+          "src/main/resources/assets/end_mod/models/item/lithuim_ore.json",
+          "src/main/java/net/mcreator/endmod/block/LithuimOreBlock.java",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/lithuim_ore_biome_modifier.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/lithuim_ore.json",
+          "src/main/resources/assets/end_mod/models/block/lithuim_ore.json",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/lithuim_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "ObsidianLithuimOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "obsidian_lithuim_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/item/obsidian_lithuim_ore.json",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/obsidian_lithuim_ore.json",
+          "src/main/resources/assets/end_mod/models/block/obsidian_lithuim_ore.json",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/obsidian_lithuim_ore_biome_modifier.json",
+          "src/main/resources/assets/end_mod/blockstates/obsidian_lithuim_ore.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/obsidian_lithuim_ore.json",
+          "src/main/java/net/mcreator/endmod/block/ObsidianLithuimOreBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/obsidian_lithuim_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "CeravonicCrystalBricksSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ceravonic_crystal_bricks_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks_slab.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks_slab_full.json",
+          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_bricks_slab.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_bricks_slab.json",
+          "src/main/java/net/mcreator/endmod/block/CeravonicCrystalBricksSlabBlock.java",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks_slab_top.json",
+          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_bricks_slab.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "ZolticCrystalBricksSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zoltic_crystal_bricks_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks_slab_full.json",
+          "src/main/java/net/mcreator/endmod/block/ZolticCrystalBricksSlabBlock.java",
+          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_bricks_slab.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_bricks_slab.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks_slab_top.json",
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_bricks_slab.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks_slab.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "ZeilonicCrystalBrickSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "zeilonic_crystal_brick_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_brick_slab.json",
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_brick_slab_full.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_brick_slab.json",
+          "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_brick_slab.json",
+          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBrickSlabBlock.java",
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_brick_slab_top.json",
+          "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_brick_slab.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "FiolicCrystalBrickSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fiolic_crystal_brick_slab",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBrickSlabBlock.java",
+          "src/main/resources/assets/end_mod/models/item/fiolic_crystal_brick_slab.json",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_brick_slab.json",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_brick_slab_full.json",
+          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_brick_slab.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_brick_slab.json",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_brick_slab_top.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "Rbtl",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rbtl",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/rbtl.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "YBtl",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "y_btl",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/y_btl.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "GBtl",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "g_btl",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/g_btl.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "Bbtl",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bbtl",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/bbtl.json"
+        ]
+      },
+      "path": "~/bricks"
+    },
+    {
+      "name": "ChorusGrassBoneMealSuccessCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_grass_bone_meal_success_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/ChorusGrassBoneMealSuccessConditionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Laser",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/LaserBlock.java",
+          "src/main/resources/assets/end_mod/models/block/laser.json",
+          "src/main/resources/assets/end_mod/blockstates/laser.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/laser.json"
+        ]
+      }
+    },
+    {
+      "name": "LaserEmiterRedstoneOn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser_emiter_redstone_on",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/LaserEmiterRedstoneOnProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "LaserEmiter",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser_emiter",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/LaserEmiterBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/laser_emiter.json",
+          "src/main/resources/assets/end_mod/models/block/laser_emiter.json",
+          "src/main/resources/assets/end_mod/models/item/laser_emiter.json",
+          "src/main/resources/assets/end_mod/blockstates/laser_emiter.json"
+        ]
+      }
+    },
+    {
+      "name": "LaserEmiterRedstoneOff",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser_emiter_redstone_off",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/LaserEmiterRedstoneOffProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "LaserBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/LaserBlockAddedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "LaserNeighbourBlockChanges",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser_neighbour_block_changes",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/LaserNeighbourBlockChangesProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Lihgton",
+      "type": "blockstates",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lihgton",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/lihgton_blockstate_0.json"
+        ]
+      }
+    },
+    {
+      "name": "LaserDetector",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser_detector",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/laser_detector.json",
+          "src/main/java/net/mcreator/endmod/block/LaserDetectorBlock.java",
+          "src/main/resources/assets/end_mod/models/block/laser_detector.json",
+          "src/main/resources/assets/end_mod/models/item/laser_detector.json",
+          "src/main/resources/assets/end_mod/blockstates/laser_detector.json"
+        ]
+      }
+    },
+    {
+      "name": "LaserDetectorEmittedRedstonePower",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser_detector_emitted_redstone_power",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/LaserDetectorEmittedRedstonePowerProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Detector",
+      "type": "blockstates",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "detector",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/detector_blockstate_0.json"
+        ]
+      }
+    },
+    {
+      "name": "LaserDetectorNeighbourBlockChanges",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laser_detector_neighbour_block_changes",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/LaserDetectorNeighbourBlockChangesProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "YttriumCrystal",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "yttrium_crystal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/item/YttriumCrystalItem.java",
+          "src/main/resources/assets/end_mod/models/item/yttrium_crystal.json"
+        ]
+      }
+    },
+    {
+      "name": "YttriumOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "yttrium_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/YttriumOreBlock.java",
+          "src/main/resources/assets/end_mod/models/block/yttrium_ore.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/yttrium_ore.json",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/yttrium_ore.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/yttrium_ore.json",
+          "src/main/resources/assets/end_mod/models/item/yttrium_ore.json",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/yttrium_ore_biome_modifier.json",
+          "src/main/resources/assets/end_mod/blockstates/yttrium_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "MAKELAZER",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "makelazer",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/makelazer.json"
+        ]
+      }
+    },
+    {
+      "name": "MAKDECTOR",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "makdector",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/makdector.json"
+        ]
+      }
+    },
+    {
+      "name": "YttriumSandComposite",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "yttrium_sand_composite",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/YttriumSandCompositeBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/yttrium_sand_composite.json",
+          "src/main/resources/assets/end_mod/blockstates/yttrium_sand_composite.json",
+          "src/main/resources/assets/end_mod/models/item/yttrium_sand_composite.json",
+          "src/main/resources/assets/end_mod/models/block/yttrium_sand_composite.json"
+        ]
+      }
+    },
+    {
+      "name": "YtrriumGlass",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ytrrium_glass",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/block/YtrriumGlassBlock.java",
+          "src/main/resources/assets/end_mod/models/item/ytrrium_glass.json",
+          "src/main/resources/assets/end_mod/blockstates/ytrrium_glass.json",
+          "src/main/resources/assets/end_mod/models/block/ytrrium_glass.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/ytrrium_glass.json"
+        ]
+      }
+    },
+    {
+      "name": "Ymix",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ymix",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/ymix.json"
+        ]
+      }
+    },
+    {
+      "name": "SmeiltY",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "smeilt_y",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/smeilt_y.json",
+          "src/main/resources/data/end_mod/advancement/recipes/smeilt_y.json"
+        ]
+      }
+    },
+    {
+      "name": "ChorusBloom",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_bloom",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_bloom.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_bloom.json",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_bloom.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_bloom.json",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_bloom_biome_modifier.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_bloom.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusBloomBlock.java",
+          "src/main/resources/assets/end_mod/models/item/chorus_bloom.json"
+        ]
+      }
+    },
+    {
+      "name": "CREATEY",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "createy",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/end_mod/recipe/createy.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:replaceable": [
+      "~CUSTOM:Laser",
+      "~CUSTOM:Goop"
+    ],
+    "BLOCKS:minecraft:mineable/axe": [
+      "~CUSTOM:StrippedChorusWood",
+      "~CUSTOM:StrippedChorusLog",
+      "~CUSTOM:ChorusPlanks",
+      "~CUSTOM:ChorusLog",
+      "~CUSTOM:ChorusWood"
+    ],
+    "BLOCKS:minecraft:slabs": [
+      "~CUSTOM:FiolicCrystalBrickSlab",
+      "~CUSTOM:ZeilonicCrystalBrickSlab",
+      "~CUSTOM:ZolticCrystalBricksSlab",
+      "~CUSTOM:CeravonicCrystalBricksSlab",
+      "~CUSTOM:ChorusSlab"
+    ],
+    "BLOCKS:minecraft:stairs": [
+      "~CUSTOM:FiolicCrystalStairs",
+      "~CUSTOM:ZeilonicCrystalStairs",
+      "~CUSTOM:ZolticCrystalStairs",
+      "~CUSTOM:CeravonicCrystalStairs",
+      "~CUSTOM:ChorusStairs"
+    ],
+    "BLOCKS:minecraft:wooden_fences": [
+      "~CUSTOM:ChorusFence"
+    ],
+    "BLOCKS:minecraft:wooden_pressure_plates": [
+      "~CUSTOM:ChorusPressurePlate"
+    ],
+    "BLOCKS:minecraft:wooden_buttons": [
+      "~CUSTOM:ChorusButton"
+    ],
+    "BLOCKS:minecraft:doors": [
+      "~CUSTOM:ChorusDoor"
+    ],
+    "BLOCKS:minecraft:trapdoors": [
+      "~CUSTOM:ChorusTrapdoor"
+    ],
+    "BLOCKS:minecraft:mob_interactable_doors": [
+      "~CUSTOM:ChorusDoor"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:YtrriumGlass",
+      "~CUSTOM:Lithuimblock"
+    ],
+    "BLOCKS:minecraft:mineable/shovel": [
+      "~CUSTOM:YttriumSandComposite"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "block.end_mod.zeilonic_crystal_block": "Zielonlic Crystal Block",
+      "block.end_mod.goop": "Goop",
+      "block.end_mod.chorus_fence_gate": "Chorus Fence Gate",
+      "block.end_mod.zoltic_crystal_block": "Zoltic Crystal Block",
+      "block.end_mod.chorus_sappling": "Chorus Sappling",
+      "block.end_mod.chorus_button": "Chorus Button",
+      "item.end_mod.goop_bucket": "Goop Bucket",
+      "block.end_mod.ceravonic_crystal_stairs": "Ceravonic Crystal Brick Stairs",
+      "block.end_mod.zeilonic_crystal_stairs": "Zeilonic Crystal Brick Stairs",
+      "block.end_mod.chorus_stairs": "Chorus Stairs",
+      "effect.end_mod.gooped": "Gooped",
+      "block.end_mod.stripped_chorus_wood": "Stripped Chorus Wood",
+      "block.end_mod.fiolic_crystal_stairs": "Fiolic Crystal Brick Stairs",
+      "block.end_mod.chorus_slab": "Chorus Slab",
+      "block.end_mod.chorus_planks": "Chorus Planks",
+      "block.end_mod.chorus_fence": "Chorus Fence",
+      "biome.end_mod.crystal_plains": "Crystal Plains",
+      "block.end_mod.zoltic_crystal_bricks": "Zoltic Crystal Bricks",
+      "block.end_mod.zeilonic_crystal_bricks": "Zielonlic Crystal Bricks",
+      "fluid.end_mod.goop": "Goop",
+      "block.end_mod.chorus_log": "Chorus Log",
+      "block.end_mod.fiolic_crystal_block": "Fiolic Crystal Block",
+      "death.attack.disolve.player": "%1$s died whilst trying to escape %2$s",
+      "block.end_mod.zielonic_crystal": "Zielonlic Crystal",
+      "death.attack.disolve": "%1$s disoved in goop",
+      "block.end_mod.ceravonic_crystal": "Ceravonic Crystal",
+      "block.end_mod.zoltic_crystal_stairs": "Zoltic Crystal Brick Stairs",
+      "block.end_mod.zoltic_crystal": "Zoltic Crystal",
+      "block.end_mod.chorus_wood": "Chorus Wood",
+      "block.end_mod.chorus_grass_plant": "Chorus Grass Plant",
+      "biome.end_mod.chorus_forest": "Chorus Forest",
+      "block.end_mod.chorus_leaves": "Chorus Leaves",
+      "block.end_mod.chorus_trapdoor": "Chorus Trapdoor",
+      "block.end_mod.chorus_daisy": "Chorus Daisy",
+      "block.end_mod.chorus_pressure_plate": "Chorus Pressure Plate",
+      "block.end_mod.fiolic_crystal_bricks": "Fiolic Crystal Bricks",
+      "block.end_mod.stripped_chorus_log": "Stripped Chorus Log",
+      "block.end_mod.ceravonic_crystal_block": "Ceravonic Crystal Block",
+      "death.attack.disolve.item": "%1$s was killed by %2$s using %3$s",
+      "block.end_mod.chorus_door": "Chorus Door",
+      "block.end_mod.ceravonic_crystal_bricks": "Ceravonic Crystal Bricks",
+      "block.end_mod.fiolic_crystal": "Fiolic Crystal",
+      "block.end_mod.chorus_grass": "Chorus Grass",
+      "fluid_type.end_mod.goop": "Goop",
+      "item.end_mod.grimble_spawn_egg": "Grimble Spawn Egg",
+      "entity.end_mod.grimble": "Grimble",
+      "item.minecraft.tipped_arrow.effect.bottle_of_goop": "Goopy Arrow",
+      "item.minecraft.lingering_potion.effect.bottle_of_goop": "Lingering Bottle Of Goop",
+      "item.minecraft.potion.effect.bottle_of_goop": "Bottle Of Goop",
+      "item.minecraft.splash_potion.effect.bottle_of_goop": "Splash Bottle Of Goop",
+      "item.end_mod.lithium_chunk": "Lithium Chunk",
+      "block.end_mod.lithuimblock": "Lithuim Block",
+      "item.end_mod.lithium_chunk.description_0": "Wonderfull in water!",
+      "effect.end_mod.hydrophobic": "Hydrophobic",
+      "item.minecraft.potion.effect.hydrophobia": "Potion of Hydrophobia",
+      "item.minecraft.splash_potion.effect.hydrophobia": "Splash Potion of Hydrophobia",
+      "item.minecraft.lingering_potion.effect.hydrophobia": "Lingering Potion of Hydrophobia",
+      "item.minecraft.tipped_arrow.effect.hydrophobia": "Arrow of Hydrophobia",
+      "block.end_mod.lithuim_ore": "Lithuim Ore",
+      "block.end_mod.obsidian_lithuim_ore": "Obsidian Lithuim Ore",
+      "block.end_mod.ceravonic_crystal_bricks_slab": "Ceravonic Crystal Brick Slab",
+      "block.end_mod.zoltic_crystal_bricks_slab": "Zoltic Crystal Brick Slab",
+      "block.end_mod.zeilonic_crystal_brick_slab": "Zielonlic Crystal Brick Slab",
+      "block.end_mod.fiolic_crystal_brick_slab": "Fiolic Crystal Brick Slab",
+      "block.end_mod.laser": "Laser",
+      "block.end_mod.laser_emiter": "Laser Emiter",
+      "block.end_mod.laser_detector": "Laser Detector",
+      "item.end_mod.yttrium_crystal": "Yttrium Crystal",
+      "block.end_mod.yttrium_ore": "Yttrium Ore",
+      "block.end_mod.yttrium_sand_composite": "Yttrium Sand Composite",
+      "block.end_mod.ytrrium_glass": "Ytrrium Glass",
+      "block.end_mod.chorus_bloom": "Chorus Bloom"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/endmod/mixin/BiomeSourceMixin.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModEndBiomes.java",
+      "src/main/java/net/mcreator/endmod/mixin/ChunkNoiseSamplerMixin.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModSurfaceRules.java",
+      "src/main/java/net/mcreator/endmod/endbiomes/WeightedPicker.java",
+      "src/main/java/net/mcreator/endmod/mixin/NoiseGeneratorSettingsAccess.java",
+      "src/main/java/net/mcreator/endmod/endbiomes/TheEndBiomeData.java",
+      "src/main/java/net/mcreator/endmod/endbiomes/SamplerHooks.java",
+      "src/main/java/net/mcreator/endmod/mixin/TheEndBiomeSourceMixin.java",
+      "src/main/java/net/mcreator/endmod/mixin/ClimateSamplerMixin.java",
+      "src/main/java/net/mcreator/endmod/endbiomes/TheEndBiomes.java",
+      "src/main/java/net/mcreator/endmod/mixin/NoiseConfigMixin.java",
+      "src/main/java/net/mcreator/endmod/world/features/StructureFeature.java",
+      "src/main/java/net/mcreator/endmod/world/features/configurations/StructureFeatureConfiguration.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModFluids.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModFluidTypes.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModMobEffects.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModPotions.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModBlocks.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModItems.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModEntities.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModEntityRenderers.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModFeatures.java",
+      "src/main/java/net/mcreator/endmod/EndModMod.java",
+      "src/main/resources/end_mod.mixins.json",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/endmod/init/EndModModTabs.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/endmod/init/EndModModModels.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "wood",
+        "children": []
+      },
+      {
+        "name": "bricks",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "end_mod",
+    "modName": "Life Death \u0026 Lithium ",
+    "version": "1.0.0",
+    "author": "shrimpLiquid, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "modPicture": "logo",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.endmod"
+  },
+  "mcreatorVersion": 202500345720
+}

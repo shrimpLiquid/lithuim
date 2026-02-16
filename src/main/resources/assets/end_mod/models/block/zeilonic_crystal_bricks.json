@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/greenbrick",
+    "up": "end_mod:block/greenbrick",
+    "north": "end_mod:block/greenbrick",
+    "east": "end_mod:block/greenbrick",
+    "south": "end_mod:block/greenbrick",
+    "west": "end_mod:block/greenbrick",
+    "particle": "end_mod:block/greenbrick"
+  },
+  "render_type": "solid"
+}

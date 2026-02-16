@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "end_mod:chorus_slab",
+    "end_mod:zoltic_crystal_bricks_slab",
+    "end_mod:fiolic_crystal_brick_slab",
+    "end_mod:zeilonic_crystal_brick_slab",
+    "end_mod:ceravonic_crystal_bricks_slab"
+  ]
+}

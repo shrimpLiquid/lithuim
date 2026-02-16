@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/stripped_chorus_log",
+    "up": "end_mod:block/stripped_chorus_log",
+    "north": "end_mod:block/stripped_chorus_log_side",
+    "east": "end_mod:block/stripped_chorus_log_side",
+    "south": "end_mod:block/stripped_chorus_log_side",
+    "west": "end_mod:block/stripped_chorus_log_side",
+    "particle": "end_mod:block/stripped_chorus_log"
+  },
+  "render_type": "solid"
+}

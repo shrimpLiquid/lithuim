@@ -1,0 +1,58 @@
+{
+  "type": "end_mod:chorus_tree",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "end_mod:structure_feature",
+          "config": {
+            "structure": "end_mod:tree1",
+            "random_rotation": true,
+            "random_mirror": true,
+            "ignored_blocks": "minecraft:air",
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "end_mod:structure_feature",
+          "config": {
+            "structure": "end_mod:tree2",
+            "random_rotation": true,
+            "random_mirror": true,
+            "ignored_blocks": "minecraft:air",
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "end_mod:structure_feature",
+          "config": {
+            "structure": "end_mod:tree3",
+            "random_rotation": true,
+            "random_mirror": true,
+            "ignored_blocks": "minecraft:air",
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          }
+        },
+        "placement": []
+      }
+    ]
+  }
+}

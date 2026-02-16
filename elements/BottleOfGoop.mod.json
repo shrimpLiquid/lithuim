@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Bottle Of Goop",
+    "splashName": "Splash Bottle Of Goop",
+    "lingeringName": "Lingering Bottle Of Goop",
+    "arrowName": "Goopy Arrow",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Gooped"
+        },
+        "duration": 3600,
+        "infinite": false,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

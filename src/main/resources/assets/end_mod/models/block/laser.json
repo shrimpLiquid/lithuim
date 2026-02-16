@@ -1,0 +1,9 @@
+{
+  "parent": "end_mod:custom/model_1",
+  "textures": {
+    "all": "end_mod:block/laserbeam",
+    "particle": "end_mod:block/laserbeam",
+    "0": "end_mod:block/laserbeam"
+  },
+  "render_type": "cutout"
+}

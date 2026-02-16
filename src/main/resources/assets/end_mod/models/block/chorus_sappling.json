@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "end_mod:block/sapling",
+    "particle": "end_mod:block/sapling"
+  },
+  "render_type": "cutout"
+}

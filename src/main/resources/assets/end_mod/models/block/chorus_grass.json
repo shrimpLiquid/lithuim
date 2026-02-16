@@ -1,0 +1,11 @@
+{
+  "parent": "block/grass_block",
+  "textures": {
+    "bottom": "end_mod:block/end_stone",
+    "top": "end_mod:block/end_grass_top",
+    "side": "end_mod:block/end_grass",
+    "overlay": "end_mod:block/end_grass",
+    "particle": "end_mod:block/end_stone"
+  },
+  "render_type": "cutout_mipped"
+}

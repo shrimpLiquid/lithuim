@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:sand",
+      "count": 1
+    },
+    {
+      "item": "end_mod:yttrium_crystal",
+      "count": 1
+    },
+    {
+      "item": "end_mod:ytrrium_glass",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " aa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "end_mod:zeilonic_crystal_bricks"
+    }
+  },
+  "result": {
+    "id": "end_mod:zeilonic_crystal_stairs",
+    "count": 1
+  }
+}

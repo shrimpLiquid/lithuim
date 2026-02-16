@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/fiolic",
+    "up": "end_mod:block/fiolic",
+    "north": "end_mod:block/fiolic",
+    "east": "end_mod:block/fiolic",
+    "south": "end_mod:block/fiolic",
+    "west": "end_mod:block/fiolic",
+    "particle": "end_mod:block/fiolic"
+  },
+  "render_type": "solid"
+}

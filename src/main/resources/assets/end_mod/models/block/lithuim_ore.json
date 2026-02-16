@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/lithuimore",
+    "up": "end_mod:block/lithuimore",
+    "north": "end_mod:block/lithuimore",
+    "east": "end_mod:block/lithuimore",
+    "south": "end_mod:block/lithuimore",
+    "west": "end_mod:block/lithuimore",
+    "particle": "end_mod:block/lithuimore"
+  },
+  "render_type": "solid"
+}

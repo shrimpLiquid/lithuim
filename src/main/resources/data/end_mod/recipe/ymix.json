@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "end_mod:yttrium_crystal"
+    },
+    {
+      "item": "minecraft:sand"
+    },
+    {
+      "item": "minecraft:sand"
+    },
+    {
+      "item": "end_mod:yttrium_crystal"
+    }
+  ],
+  "result": {
+    "id": "end_mod:yttrium_sand_composite",
+    "count": 3
+  }
+}

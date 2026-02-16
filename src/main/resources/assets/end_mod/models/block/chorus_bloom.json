@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "end_mod:block/chorus_bloom",
+    "particle": "end_mod:block/chorus_bloom"
+  },
+  "render_type": "cutout"
+}

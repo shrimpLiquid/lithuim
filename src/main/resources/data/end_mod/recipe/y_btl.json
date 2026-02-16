@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "end_mod:zoltic_crystal_bricks"
+    }
+  },
+  "result": {
+    "id": "end_mod:zoltic_crystal_bricks_slab",
+    "count": 1
+  }
+}

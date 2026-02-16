@@ -1,0 +1,9 @@
+{
+  "parent": "block/door_bottom_left_open",
+  "textures": {
+    "particle": "end_mod:block/doorbot",
+    "bottom": "end_mod:block/doorbot",
+    "top": "end_mod:block/doortop"
+  },
+  "render_type": "solid"
+}

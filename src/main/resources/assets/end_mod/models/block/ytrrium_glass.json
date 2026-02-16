@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/ytrrimglass",
+    "up": "end_mod:block/ytrrimglass",
+    "north": "end_mod:block/ytrrimglass",
+    "east": "end_mod:block/ytrrimglass",
+    "south": "end_mod:block/ytrrimglass",
+    "west": "end_mod:block/ytrrimglass",
+    "particle": "end_mod:block/ytrrimglass"
+  },
+  "render_type": "translucent"
+}

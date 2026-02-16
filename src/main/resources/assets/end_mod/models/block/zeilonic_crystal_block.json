@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/zielonic_coral",
+    "up": "end_mod:block/zielonic_coral",
+    "north": "end_mod:block/zielonic_coral",
+    "east": "end_mod:block/zielonic_coral",
+    "south": "end_mod:block/zielonic_coral",
+    "west": "end_mod:block/zielonic_coral",
+    "particle": "end_mod:block/zielonic_coral"
+  },
+  "render_type": "solid"
+}

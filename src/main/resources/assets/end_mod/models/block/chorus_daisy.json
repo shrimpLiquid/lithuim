@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "end_mod:block/chorus_daisy",
+    "particle": "end_mod:block/chorus_daisy"
+  },
+  "render_type": "cutout"
+}

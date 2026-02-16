@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "end_mod:block/laser"
+    },
+    "facing=east": {
+      "model": "end_mod:block/laser",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "end_mod:block/laser",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "end_mod:block/laser",
+      "y": 270
+    }
+  }
+}

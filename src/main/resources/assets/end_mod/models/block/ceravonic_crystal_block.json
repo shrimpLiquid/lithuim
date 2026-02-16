@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/ceravonic_coral",
+    "up": "end_mod:block/ceravonic_coral",
+    "north": "end_mod:block/ceravonic_coral",
+    "east": "end_mod:block/ceravonic_coral",
+    "south": "end_mod:block/ceravonic_coral",
+    "west": "end_mod:block/ceravonic_coral",
+    "particle": "end_mod:block/ceravonic_coral"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "end_mod:ceravonic_crystal_bricks_slab"
+    }
+  },
+  "result": {
+    "id": "end_mod:ceravonic_crystal_bricks_slab",
+    "count": 1
+  }
+}

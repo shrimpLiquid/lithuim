@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "end_mod:ceravonic_crystal_stairs",
+    "end_mod:zoltic_crystal_stairs",
+    "end_mod:fiolic_crystal_stairs",
+    "end_mod:chorus_stairs",
+    "end_mod:zeilonic_crystal_stairs"
+  ]
+}

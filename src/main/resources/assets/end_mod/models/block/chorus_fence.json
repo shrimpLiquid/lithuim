@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_side",
+  "textures": {
+    "texture": "end_mod:block/chorus_planks",
+    "particle": "end_mod:block/chorus_planks"
+  },
+  "render_type": "solid"
+}

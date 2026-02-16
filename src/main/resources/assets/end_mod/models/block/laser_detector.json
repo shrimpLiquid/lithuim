@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/observer_top",
+    "up": "minecraft:block/observer_top",
+    "north": "end_mod:block/laserdetector",
+    "east": "end_mod:block/detector_off",
+    "south": "end_mod:block/laserside",
+    "west": "end_mod:block/detector_off",
+    "particle": "minecraft:block/observer_top"
+  },
+  "render_type": "solid"
+}

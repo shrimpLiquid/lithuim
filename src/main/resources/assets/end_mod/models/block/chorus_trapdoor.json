@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_orientable_trapdoor_bottom",
+  "textures": {
+    "texture": "end_mod:block/trapdoor",
+    "particle": "end_mod:block/trapdoor"
+  },
+  "render_type": "solid"
+}

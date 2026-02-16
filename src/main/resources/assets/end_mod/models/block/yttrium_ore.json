@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/yttrium_ore",
+    "up": "end_mod:block/yttrium_ore",
+    "north": "end_mod:block/yttrium_ore",
+    "east": "end_mod:block/yttrium_ore",
+    "south": "end_mod:block/yttrium_ore",
+    "west": "end_mod:block/yttrium_ore",
+    "particle": "end_mod:block/yttrium_ore"
+  },
+  "render_type": "solid"
+}

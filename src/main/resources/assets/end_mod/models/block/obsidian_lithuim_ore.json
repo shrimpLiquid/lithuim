@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "end_mod:block/obslithuimore",
+    "up": "end_mod:block/obslithuimore",
+    "north": "end_mod:block/obslithuimore",
+    "east": "end_mod:block/obslithuimore",
+    "south": "end_mod:block/obslithuimore",
+    "west": "end_mod:block/obslithuimore",
+    "particle": "end_mod:block/obslithuimore"
+  },
+  "render_type": "solid"
+}

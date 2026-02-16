@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "end_mod:block/greenbrick",
+    "bottom": "end_mod:block/greenbrick",
+    "top": "end_mod:block/greenbrick",
+    "side": "end_mod:block/greenbrick"
+  },
+  "render_type": "solid"
+}

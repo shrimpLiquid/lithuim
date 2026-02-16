@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "end_mod:block/redbrick",
+    "bottom": "end_mod:block/redbrick",
+    "top": "end_mod:block/redbrick",
+    "side": "end_mod:block/redbrick"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "potion",
+  "definition": {
+    "potionName": "Potion of Hydrophobia",
+    "splashName": "Splash Potion of Hydrophobia",
+    "lingeringName": "Lingering Potion of Hydrophobia",
+    "arrowName": "Arrow of Hydrophobia",
+    "effects": [
+      {
+        "effect": {
+          "value": "CUSTOM:Hydrophobic"
+        },
+        "duration": 3600,
+        "infinite": false,
+        "amplifier": 0,
+        "ambient": false,
+        "showParticles": true
+      }
+    ]
+  }
+}

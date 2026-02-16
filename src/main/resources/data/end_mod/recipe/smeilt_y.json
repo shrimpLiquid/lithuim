@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "end_mod:yttrium_sand_composite"
+  },
+  "result": {
+    "id": "end_mod:ytrrium_glass"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "end_mod:block/yellowbrick",
+    "bottom": "end_mod:block/yellowbrick",
+    "top": "end_mod:block/yellowbrick",
+    "side": "end_mod:block/yellowbrick"
+  },
+  "render_type": "solid"
+}

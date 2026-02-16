@@ -1,0 +1,287 @@
+{
+  "type": "end_mod:crystalgen",
+  "config": {
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:simple_random_selector",
+          "config": {
+            "features": [
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:red1",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              },
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:red2",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              },
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:red3",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              }
+            ]
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_random_selector",
+          "config": {
+            "features": [
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:yel1",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              },
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:yel2",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              },
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:yel3",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              }
+            ]
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_random_selector",
+          "config": {
+            "features": [
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:gren1",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              },
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:gren2",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              },
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:gren3",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              }
+            ]
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:simple_random_selector",
+          "config": {
+            "features": [
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:blue1",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              },
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:blue2",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              },
+              {
+                "feature": {
+                  "type": "end_mod:structure_feature",
+                  "config": {
+                    "structure": "end_mod:blue3",
+                    "random_rotation": true,
+                    "random_mirror": true,
+                    "ignored_blocks": [
+                      "minecraft:air",
+                      "minecraft:glass"
+                    ],
+                    "offset": [
+                      0,
+                      -2,
+                      0
+                    ]
+                  }
+                },
+                "placement": []
+              }
+            ]
+          }
+        },
+        "placement": []
+      }
+    ]
+  }
+}

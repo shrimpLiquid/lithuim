@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "end_mod:block/chorus_planks",
+    "bottom": "end_mod:block/chorus_planks",
+    "top": "end_mod:block/chorus_planks",
+    "side": "end_mod:block/chorus_planks"
+  },
+  "render_type": "solid"
+}

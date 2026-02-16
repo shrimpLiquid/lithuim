@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "end_mod:stripped_chorus_log",
+    "end_mod:chorus_wood",
+    "end_mod:chorus_planks",
+    "end_mod:chorus_log",
+    "end_mod:stripped_chorus_wood"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "_fv": 79,
+  "_type": "blockstates",
+  "definition": {
+    "block": "LaserEmiter",
+    "blockstateList": [
+      {
+        "texture": "minecraft:observer_top",
+        "textureTop": "minecraft:observer_top",
+        "textureLeft": "laserside",
+        "textureFront": "lazer_front",
+        "textureRight": "laserside",
+        "textureBack": "laseron",
+        "particleTexture": "",
+        "renderType": 0,
+        "customModelName": "Normal",
+        "luminance": 5,
+        "boundingBoxes": []
+      }
+    ]
+  }
+}

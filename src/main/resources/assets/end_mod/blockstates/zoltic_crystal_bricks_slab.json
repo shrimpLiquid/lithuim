@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "end_mod:block/zoltic_crystal_bricks_slab"
+    },
+    "type=top": {
+      "model": "end_mod:block/zoltic_crystal_bricks_slab_top"
+    },
+    "type=double": {
+      "model": "end_mod:block/zoltic_crystal_bricks_slab_full"
+    }
+  }
+}
