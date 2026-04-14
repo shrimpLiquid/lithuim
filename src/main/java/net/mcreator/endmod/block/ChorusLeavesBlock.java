@@ -14,6 +14,8 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
 public class ChorusLeavesBlock extends Block {
+	private static final VoxelShape SHAPE = box(0, 0, 0, 16, 15.999, 16);
+
 	public ChorusLeavesBlock() {
 		super(BlockBehaviour.Properties.of().sound(SoundType.GRASS).strength(0.2f).lightLevel(s -> 1).noOcclusion().isRedstoneConductor((bs, br, bp) -> false).ignitedByLava());
 	}
@@ -35,7 +37,7 @@ public class ChorusLeavesBlock extends Block {
 
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
-		return box(0, 0, 0, 16, 15.999, 16);
+		return (SHAPE);
 	}
 
 	@Override

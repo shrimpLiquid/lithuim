@@ -39,7 +39,6 @@ public class EndModModBlocks {
 	public static final DeferredBlock<Block> ZOLTIC_CRYSTAL;
 	public static final DeferredBlock<Block> ZIELONIC_CRYSTAL;
 	public static final DeferredBlock<Block> FIOLIC_CRYSTAL;
-	public static final DeferredBlock<Block> GOOP;
 	public static final DeferredBlock<Block> CERAVONIC_CRYSTAL_BRICKS;
 	public static final DeferredBlock<Block> ZOLTIC_CRYSTAL_BRICKS;
 	public static final DeferredBlock<Block> ZEILONIC_CRYSTAL_BRICKS;
@@ -62,6 +61,7 @@ public class EndModModBlocks {
 	public static final DeferredBlock<Block> YTTRIUM_SAND_COMPOSITE;
 	public static final DeferredBlock<Block> YTRRIUM_GLASS;
 	public static final DeferredBlock<Block> CHORUS_BLOOM;
+	public static final DeferredBlock<Block> GOOP;
 	static {
 		CHORUS_WOOD = REGISTRY.register("chorus_wood", ChorusWoodBlock::new);
 		CHORUS_LOG = REGISTRY.register("chorus_log", ChorusLogBlock::new);
@@ -89,7 +89,6 @@ public class EndModModBlocks {
 		ZOLTIC_CRYSTAL = REGISTRY.register("zoltic_crystal", ZolticCrystalBlock::new);
 		ZIELONIC_CRYSTAL = REGISTRY.register("zielonic_crystal", ZielonicCrystalBlock::new);
 		FIOLIC_CRYSTAL = REGISTRY.register("fiolic_crystal", FiolicCrystalBlock::new);
-		GOOP = REGISTRY.register("goop", GoopBlock::new);
 		CERAVONIC_CRYSTAL_BRICKS = REGISTRY.register("ceravonic_crystal_bricks", CeravonicCrystalBricksBlock::new);
 		ZOLTIC_CRYSTAL_BRICKS = REGISTRY.register("zoltic_crystal_bricks", ZolticCrystalBricksBlock::new);
 		ZEILONIC_CRYSTAL_BRICKS = REGISTRY.register("zeilonic_crystal_bricks", ZeilonicCrystalBricksBlock::new);
@@ -112,6 +111,7 @@ public class EndModModBlocks {
 		YTTRIUM_SAND_COMPOSITE = REGISTRY.register("yttrium_sand_composite", YttriumSandCompositeBlock::new);
 		YTRRIUM_GLASS = REGISTRY.register("ytrrium_glass", YtrriumGlassBlock::new);
 		CHORUS_BLOOM = REGISTRY.register("chorus_bloom", ChorusBloomBlock::new);
+		GOOP = REGISTRY.register("goop", GoopBlock::new);
 	}
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

@@ -15,8 +15,8 @@ public class EndModModEndBiomes {
 	@SubscribeEvent
 	public static void init(FMLCommonSetupEvent event) {
 		event.enqueueWork(() -> {
-			TheEndBiomes.addHighlandsBiome(ResourceKey.create(Registries.BIOME, ResourceLocation.parse("end_mod:chorus_forest")), 7d);
-			TheEndBiomes.addHighlandsBiome(ResourceKey.create(Registries.BIOME, ResourceLocation.parse("end_mod:crystal_plains")), 6.9d);
+			TheEndBiomes.addHighlandsBiome(ResourceKey.create(Registries.BIOME, ResourceLocation.parse("end_mod:chorus_forest")), 1d);
+			TheEndBiomes.addHighlandsBiome(ResourceKey.create(Registries.BIOME, ResourceLocation.parse("end_mod:crystal_plains")), 1d);
 		});
 	}
 }

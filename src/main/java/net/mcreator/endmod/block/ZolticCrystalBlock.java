@@ -20,6 +20,8 @@ import net.minecraft.core.BlockPos;
 import net.mcreator.endmod.procedures.CeravonicBlockValidPlacementConditionProcedure;
 
 public class ZolticCrystalBlock extends Block {
+	private static final VoxelShape SHAPE = box(0, 0, 0, 16, 15.999, 16);
+
 	public ZolticCrystalBlock() {
 		super(BlockBehaviour.Properties.of().sound(SoundType.GLASS).strength(1f, 10f).lightLevel(s -> 1).noOcclusion().isRedstoneConductor((bs, br, bp) -> false).instrument(NoteBlockInstrument.HAT));
 	}
@@ -41,7 +43,7 @@ public class ZolticCrystalBlock extends Block {
 
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
-		return box(0, 0, 0, 16, 15.999, 16);
+		return (SHAPE);
 	}
 
 	@Override

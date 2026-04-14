@@ -50,7 +50,6 @@ public class EndModModItems {
 	public static final DeferredItem<Item> ZOLTIC_CRYSTAL;
 	public static final DeferredItem<Item> ZIELONIC_CRYSTAL;
 	public static final DeferredItem<Item> FIOLIC_CRYSTAL;
-	public static final DeferredItem<Item> GOOP_BUCKET;
 	public static final DeferredItem<Item> CERAVONIC_CRYSTAL_BRICKS;
 	public static final DeferredItem<Item> ZOLTIC_CRYSTAL_BRICKS;
 	public static final DeferredItem<Item> ZEILONIC_CRYSTAL_BRICKS;
@@ -59,7 +58,6 @@ public class EndModModItems {
 	public static final DeferredItem<Item> ZOLTIC_CRYSTAL_STAIRS;
 	public static final DeferredItem<Item> ZEILONIC_CRYSTAL_STAIRS;
 	public static final DeferredItem<Item> FIOLIC_CRYSTAL_STAIRS;
-	public static final DeferredItem<Item> GRIMBLE_SPAWN_EGG;
 	public static final DeferredItem<Item> LITHIUM_CHUNK;
 	public static final DeferredItem<Item> LITHUIMBLOCK;
 	public static final DeferredItem<Item> LITHUIM_ORE;
@@ -75,6 +73,8 @@ public class EndModModItems {
 	public static final DeferredItem<Item> YTTRIUM_SAND_COMPOSITE;
 	public static final DeferredItem<Item> YTRRIUM_GLASS;
 	public static final DeferredItem<Item> CHORUS_BLOOM;
+	public static final DeferredItem<Item> GRIMBLE_SPAWN_EGG;
+	public static final DeferredItem<Item> GOOP_BUCKET;
 	static {
 		CHORUS_WOOD = block(EndModModBlocks.CHORUS_WOOD);
 		CHORUS_LOG = block(EndModModBlocks.CHORUS_LOG);
@@ -102,7 +102,6 @@ public class EndModModItems {
 		ZOLTIC_CRYSTAL = block(EndModModBlocks.ZOLTIC_CRYSTAL);
 		ZIELONIC_CRYSTAL = block(EndModModBlocks.ZIELONIC_CRYSTAL);
 		FIOLIC_CRYSTAL = block(EndModModBlocks.FIOLIC_CRYSTAL);
-		GOOP_BUCKET = REGISTRY.register("goop_bucket", GoopItem::new);
 		CERAVONIC_CRYSTAL_BRICKS = block(EndModModBlocks.CERAVONIC_CRYSTAL_BRICKS);
 		ZOLTIC_CRYSTAL_BRICKS = block(EndModModBlocks.ZOLTIC_CRYSTAL_BRICKS);
 		ZEILONIC_CRYSTAL_BRICKS = block(EndModModBlocks.ZEILONIC_CRYSTAL_BRICKS);
@@ -111,7 +110,6 @@ public class EndModModItems {
 		ZOLTIC_CRYSTAL_STAIRS = block(EndModModBlocks.ZOLTIC_CRYSTAL_STAIRS);
 		ZEILONIC_CRYSTAL_STAIRS = block(EndModModBlocks.ZEILONIC_CRYSTAL_STAIRS);
 		FIOLIC_CRYSTAL_STAIRS = block(EndModModBlocks.FIOLIC_CRYSTAL_STAIRS);
-		GRIMBLE_SPAWN_EGG = REGISTRY.register("grimble_spawn_egg", () -> new DeferredSpawnEggItem(EndModModEntities.GRIMBLE, -1118280, -8314925, new Item.Properties()));
 		LITHIUM_CHUNK = REGISTRY.register("lithium_chunk", LithiumChunkItem::new);
 		LITHUIMBLOCK = block(EndModModBlocks.LITHUIMBLOCK);
 		LITHUIM_ORE = block(EndModModBlocks.LITHUIM_ORE);
@@ -127,6 +125,8 @@ public class EndModModItems {
 		YTTRIUM_SAND_COMPOSITE = block(EndModModBlocks.YTTRIUM_SAND_COMPOSITE);
 		YTRRIUM_GLASS = block(EndModModBlocks.YTRRIUM_GLASS);
 		CHORUS_BLOOM = block(EndModModBlocks.CHORUS_BLOOM);
+		GRIMBLE_SPAWN_EGG = REGISTRY.register("grimble_spawn_egg", () -> new DeferredSpawnEggItem(EndModModEntities.GRIMBLE, -2433643, -4301318, new Item.Properties()));
+		GOOP_BUCKET = REGISTRY.register("goop_bucket", GoopItem::new);
 	}
 
 	// Start of user code block custom items

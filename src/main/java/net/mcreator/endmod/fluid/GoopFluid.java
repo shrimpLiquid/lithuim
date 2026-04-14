@@ -14,7 +14,7 @@ import net.mcreator.endmod.init.EndModModBlocks;
 
 public abstract class GoopFluid extends BaseFlowingFluid {
 	public static final BaseFlowingFluid.Properties PROPERTIES = new BaseFlowingFluid.Properties(() -> EndModModFluidTypes.GOOP_TYPE.get(), () -> EndModModFluids.GOOP.get(), () -> EndModModFluids.FLOWING_GOOP.get()).explosionResistance(100f)
-			.tickRate(30).bucket(() -> EndModModItems.GOOP_BUCKET.get()).block(() -> (LiquidBlock) EndModModBlocks.GOOP.get());
+			.bucket(() -> EndModModItems.GOOP_BUCKET.get()).block(() -> (LiquidBlock) EndModModBlocks.GOOP.get());
 
 	private GoopFluid() {
 		super(PROPERTIES);

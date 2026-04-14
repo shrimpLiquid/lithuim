@@ -1,8 +1,6 @@
 {
   "type": "neoforge:add_spawns",
-  "biomes": {
-    "type": "neoforge:any"
-  },
+  "biomes": "end_mod:chorus_forest",
   "spawners": {
     "type": "end_mod:grimble",
     "weight": 20,

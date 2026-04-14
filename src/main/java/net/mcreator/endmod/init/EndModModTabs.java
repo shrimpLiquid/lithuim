@@ -64,16 +64,14 @@ public class EndModModTabs {
 			tabData.accept(EndModModBlocks.FIOLIC_CRYSTAL_BRICK_SLAB.get().asItem());
 			tabData.accept(EndModModBlocks.YTTRIUM_ORE.get().asItem());
 			tabData.accept(EndModModBlocks.CHORUS_BLOOM.get().asItem());
-		} else if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-			tabData.accept(EndModModItems.GOOP_BUCKET.get());
-		} else if (tabData.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
-			tabData.accept(EndModModItems.GRIMBLE_SPAWN_EGG.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.INGREDIENTS) {
 			tabData.accept(EndModModItems.LITHIUM_CHUNK.get());
 			tabData.accept(EndModModItems.YTTRIUM_CRYSTAL.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.REDSTONE_BLOCKS) {
 			tabData.accept(EndModModBlocks.LASER_EMITER.get().asItem());
 			tabData.accept(EndModModBlocks.LASER_DETECTOR.get().asItem());
+		} else if (tabData.getTabKey() == CreativeModeTabs.SPAWN_EGGS) {
+			tabData.accept(EndModModItems.GRIMBLE_SPAWN_EGG.get());
 		}
 	}
 }

@@ -12,6 +12,10 @@
     "underwaterBlock": {
       "value": ""
     },
+    "foliageColor": {
+      "value": -4301318,
+      "falpha": 0.0
+    },
     "ambientSound": {
       "value": ""
     },

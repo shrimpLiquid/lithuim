@@ -8,11 +8,11 @@
       "registry_name": "chorus_wood",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/ChorusWoodBlock.java",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_wood.json",
           "src/main/resources/assets/end_mod/models/block/chorus_wood.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_wood.json",
           "src/main/resources/assets/end_mod/blockstates/chorus_wood.json",
-          "src/main/resources/assets/end_mod/models/item/chorus_wood.json"
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_wood.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusWoodBlock.java"
         ]
       },
       "path": "~/wood"
@@ -25,11 +25,11 @@
       "registry_name": "chorus_log",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/ChorusLogBlock.java",
-          "src/main/resources/assets/end_mod/models/block/chorus_log.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_log.json",
           "src/main/resources/assets/end_mod/models/item/chorus_log.json",
-          "src/main/resources/assets/end_mod/blockstates/chorus_log.json"
+          "src/main/resources/assets/end_mod/blockstates/chorus_log.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusLogBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_log.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_log.json"
         ]
       },
       "path": "~/wood"
@@ -43,10 +43,10 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/endmod/block/ChorusPlanksBlock.java",
-          "src/main/resources/assets/end_mod/blockstates/chorus_planks.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_planks.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_planks.json",
           "src/main/resources/assets/end_mod/models/item/chorus_planks.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_planks.json"
+          "src/main/resources/assets/end_mod/models/block/chorus_planks.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_planks.json"
         ]
       },
       "path": "~/wood"
@@ -59,10 +59,10 @@
       "registry_name": "chorus_leaves",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/ChorusLeavesBlock.java",
-          "src/main/resources/assets/end_mod/models/item/chorus_leaves.json",
           "src/main/resources/assets/end_mod/models/block/chorus_leaves.json",
-          "src/main/resources/assets/end_mod/blockstates/chorus_leaves.json"
+          "src/main/java/net/mcreator/endmod/block/ChorusLeavesBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/chorus_leaves.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_leaves.json"
         ]
       },
       "path": "~/wood"
@@ -75,13 +75,13 @@
       "registry_name": "chorus_stairs",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/chorus_stairs_inner.json",
-          "src/main/resources/assets/end_mod/blockstates/chorus_stairs.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_stairs.json",
           "src/main/resources/assets/end_mod/models/item/chorus_stairs.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_stairs_outer.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_stairs_inner.json",
           "src/main/java/net/mcreator/endmod/block/ChorusStairsBlock.java",
-          "src/main/resources/assets/end_mod/models/block/chorus_stairs_outer.json"
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_stairs.json"
         ]
       },
       "path": "~/wood"
@@ -94,13 +94,13 @@
       "registry_name": "chorus_slab",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_slab.json",
-          "src/main/resources/assets/end_mod/models/item/chorus_slab.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_slab.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_slab_top.json",
-          "src/main/java/net/mcreator/endmod/block/ChorusSlabBlock.java",
           "src/main/resources/assets/end_mod/blockstates/chorus_slab.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_slab_full.json"
+          "src/main/java/net/mcreator/endmod/block/ChorusSlabBlock.java",
+          "src/main/resources/assets/end_mod/models/item/chorus_slab.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_slab_full.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_slab.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_slab.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_slab_top.json"
         ]
       },
       "path": "~/wood"
@@ -113,13 +113,13 @@
       "registry_name": "chorus_fence",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/chorus_fence_post.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_fence.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_fence.json",
           "src/main/resources/assets/end_mod/models/block/chorus_fence_inventory.json",
           "src/main/resources/assets/end_mod/models/item/chorus_fence.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_post.json",
           "src/main/java/net/mcreator/endmod/block/ChorusFenceBlock.java",
-          "src/main/resources/assets/end_mod/models/block/chorus_fence.json",
-          "src/main/resources/assets/end_mod/blockstates/chorus_fence.json"
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_fence.json"
         ]
       },
       "path": "~/wood"
@@ -132,14 +132,14 @@
       "registry_name": "chorus_fence_gate",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/blockstates/chorus_fence_gate.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_fence_gate_wall_open.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_fence_gate.json",
           "src/main/resources/assets/end_mod/models/block/chorus_fence_gate_open.json",
           "src/main/resources/assets/end_mod/models/item/chorus_fence_gate.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_fence_gate.json",
           "src/main/resources/assets/end_mod/models/block/chorus_fence_gate_wall.json",
-          "src/main/java/net/mcreator/endmod/block/ChorusFenceGateBlock.java"
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_gate.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_fence_gate_wall_open.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusFenceGateBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_fence_gate.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_fence_gate.json"
         ]
       },
       "path": "~/wood"
@@ -152,12 +152,12 @@
       "registry_name": "chorus_pressure_plate",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_pressure_plate.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_pressure_plate.json",
           "src/main/resources/assets/end_mod/models/block/chorus_pressure_plate_down.json",
-          "src/main/java/net/mcreator/endmod/block/ChorusPressurePlateBlock.java",
           "src/main/resources/assets/end_mod/blockstates/chorus_pressure_plate.json",
-          "src/main/resources/assets/end_mod/models/item/chorus_pressure_plate.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_pressure_plate.json"
+          "src/main/java/net/mcreator/endmod/block/ChorusPressurePlateBlock.java",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_pressure_plate.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_pressure_plate.json"
         ]
       },
       "path": "~/wood"
@@ -171,12 +171,12 @@
       "metadata": {
         "files": [
           "src/main/resources/data/end_mod/loot_table/blocks/chorus_button.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_button_inventory.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_button_pressed.json",
-          "src/main/resources/assets/end_mod/blockstates/chorus_button.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_button.json",
           "src/main/resources/assets/end_mod/models/block/chorus_button.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_button_pressed.json",
           "src/main/java/net/mcreator/endmod/block/ChorusButtonBlock.java",
-          "src/main/resources/assets/end_mod/models/item/chorus_button.json"
+          "src/main/resources/assets/end_mod/blockstates/chorus_button.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_button_inventory.json"
         ]
       },
       "path": "~/wood"
@@ -321,28 +321,7 @@
         "files": [
           "src/main/java/net/mcreator/endmod/procedures/BlockRightClickProcedure.java"
         ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
+        "dependencies": []
       }
     },
     {
@@ -353,11 +332,11 @@
       "registry_name": "stripped_chorus_log",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/blockstates/stripped_chorus_log.json",
-          "src/main/resources/assets/end_mod/models/block/stripped_chorus_log.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/stripped_chorus_log.json",
           "src/main/java/net/mcreator/endmod/block/StrippedChorusLogBlock.java",
-          "src/main/resources/assets/end_mod/models/item/stripped_chorus_log.json"
+          "src/main/resources/assets/end_mod/blockstates/stripped_chorus_log.json",
+          "src/main/resources/assets/end_mod/models/item/stripped_chorus_log.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/stripped_chorus_log.json",
+          "src/main/resources/assets/end_mod/models/block/stripped_chorus_log.json"
         ]
       },
       "path": "~/wood"
@@ -370,11 +349,11 @@
       "registry_name": "stripped_chorus_wood",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/StrippedChorusWoodBlock.java",
-          "src/main/resources/assets/end_mod/models/block/stripped_chorus_wood.json",
-          "src/main/resources/assets/end_mod/blockstates/stripped_chorus_wood.json",
+          "src/main/resources/assets/end_mod/models/item/stripped_chorus_wood.json",
           "src/main/resources/data/end_mod/loot_table/blocks/stripped_chorus_wood.json",
-          "src/main/resources/assets/end_mod/models/item/stripped_chorus_wood.json"
+          "src/main/resources/assets/end_mod/models/block/stripped_chorus_wood.json",
+          "src/main/java/net/mcreator/endmod/block/StrippedChorusWoodBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/stripped_chorus_wood.json"
         ]
       },
       "path": "~/wood"
@@ -387,18 +366,18 @@
       "registry_name": "chorus_door",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_left_open.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_door_top_right.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_right_open.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_door.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_door_top_right_open.json",
-          "src/main/resources/assets/end_mod/models/block/chorus_door_top_left.json",
-          "src/main/resources/assets/end_mod/blockstates/chorus_door.json",
-          "src/main/resources/assets/end_mod/models/item/chorus_door.json",
           "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_right.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_right_open.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_top_left.json",
           "src/main/resources/assets/end_mod/models/block/chorus_door_top_left_open.json",
           "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_left.json",
-          "src/main/java/net/mcreator/endmod/block/ChorusDoorBlock.java"
+          "src/main/resources/assets/end_mod/models/item/chorus_door.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_door.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusDoorBlock.java",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_bottom_left_open.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_door.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_top_right_open.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_door_top_right.json"
         ]
       },
       "path": "~/wood"
@@ -411,13 +390,13 @@
       "registry_name": "chorus_trapdoor",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/chorus_trapdoor.json",
-          "src/main/java/net/mcreator/endmod/block/ChorusTrapdoorBlock.java",
-          "src/main/resources/assets/end_mod/models/block/chorus_trapdoor_top.json",
           "src/main/resources/assets/end_mod/models/item/chorus_trapdoor.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_trapdoor.json",
+          "src/main/resources/assets/end_mod/models/block/chorus_trapdoor_top.json",
           "src/main/resources/assets/end_mod/models/block/chorus_trapdoor_open.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusTrapdoorBlock.java",
           "src/main/resources/assets/end_mod/blockstates/chorus_trapdoor.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_trapdoor.json"
+          "src/main/resources/assets/end_mod/models/block/chorus_trapdoor.json"
         ]
       },
       "path": "~/wood"
@@ -444,8 +423,8 @@
         "files": [
           "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_tree.json",
           "src/main/java/net/mcreator/endmod/world/features/ChorusTreeFeature.java",
-          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_tree.json",
-          "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_tree_biome_modifier.json"
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_tree_biome_modifier.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_tree.json"
         ],
         "has_nbt_structure": true
       }
@@ -520,11 +499,11 @@
       "metadata": {
         "files": [
           "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_grass_plant_biome_modifier.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_grass_plant.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_grass_plant.json",
           "src/main/java/net/mcreator/endmod/block/ChorusGrassPlantBlock.java",
           "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_grass_plant.json",
           "src/main/resources/data/end_mod/loot_table/blocks/chorus_grass_plant.json",
-          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_grass_plant.json",
-          "src/main/resources/assets/end_mod/models/item/chorus_grass_plant.json",
           "src/main/resources/assets/end_mod/blockstates/chorus_grass_plant.json",
           "src/main/resources/assets/end_mod/models/block/chorus_grass_plant.json"
         ]
@@ -539,10 +518,10 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/end_mod/blockstates/chorus_grass.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_grass.json",
           "src/main/java/net/mcreator/endmod/block/ChorusGrassBlock.java",
           "src/main/resources/assets/end_mod/models/block/chorus_grass.json",
-          "src/main/resources/assets/end_mod/models/item/chorus_grass.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_grass.json"
+          "src/main/resources/assets/end_mod/models/item/chorus_grass.json"
         ]
       }
     },
@@ -558,10 +537,10 @@
           "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_daisy_biome_modifier.json",
           "src/main/resources/assets/end_mod/blockstates/chorus_daisy.json",
           "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_daisy.json",
-          "src/main/resources/assets/end_mod/models/item/chorus_daisy.json",
-          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_daisy.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_daisy.json",
           "src/main/resources/assets/end_mod/models/block/chorus_daisy.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_daisy.json"
+          "src/main/resources/assets/end_mod/models/item/chorus_daisy.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_daisy.json"
         ]
       }
     },
@@ -648,11 +627,11 @@
       "registry_name": "chorus_sappling",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/ChorusSapplingBlock.java",
-          "src/main/resources/assets/end_mod/models/block/chorus_sappling.json",
           "src/main/resources/assets/end_mod/models/item/chorus_sappling.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_sappling.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusSapplingBlock.java",
           "src/main/resources/assets/end_mod/blockstates/chorus_sappling.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_sappling.json"
+          "src/main/resources/assets/end_mod/models/block/chorus_sappling.json"
         ]
       }
     },
@@ -709,8 +688,8 @@
         "files": [
           "src/main/java/net/mcreator/endmod/block/CeravonicCrystalBlockBlock.java",
           "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_block.json",
-          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_block.json",
           "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_block.json",
           "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_block.json"
         ]
       }
@@ -723,10 +702,10 @@
       "registry_name": "zoltic_crystal_block",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_block.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_block.json",
           "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_block.json",
           "src/main/resources/assets/end_mod/models/item/zoltic_crystal_block.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_block.json",
           "src/main/java/net/mcreator/endmod/block/ZolticCrystalBlockBlock.java"
         ]
       }
@@ -739,11 +718,11 @@
       "registry_name": "zeilonic_crystal_block",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_block.json",
           "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_block.json",
+          "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_block.json",
           "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_block.json",
-          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBlockBlock.java",
-          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_block.json"
+          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_block.json",
+          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBlockBlock.java"
         ]
       }
     },
@@ -755,11 +734,11 @@
       "registry_name": "fiolic_crystal_block",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_block.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_block.json",
-          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_block.json",
           "src/main/resources/assets/end_mod/models/item/fiolic_crystal_block.json",
-          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBlockBlock.java"
+          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_block.json",
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBlockBlock.java",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_block.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_block.json"
         ]
       }
     },
@@ -771,11 +750,11 @@
       "registry_name": "ceravonic_crystal",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal.json",
           "src/main/resources/assets/end_mod/models/item/ceravonic_crystal.json",
           "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal.json",
+          "src/main/java/net/mcreator/endmod/block/CeravonicBlock.java",
           "src/main/resources/assets/end_mod/models/block/ceravonic_crystal.json",
-          "src/main/java/net/mcreator/endmod/block/CeravonicBlock.java"
+          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal.json"
         ]
       }
     },
@@ -787,11 +766,11 @@
       "registry_name": "zoltic_crystal",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal.json",
           "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal.json",
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal.json",
+          "src/main/java/net/mcreator/endmod/block/ZolticCrystalBlock.java",
           "src/main/resources/assets/end_mod/models/item/zoltic_crystal.json",
-          "src/main/resources/assets/end_mod/models/block/zoltic_crystal.json",
-          "src/main/java/net/mcreator/endmod/block/ZolticCrystalBlock.java"
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal.json"
         ]
       }
     },
@@ -803,11 +782,11 @@
       "registry_name": "zielonic_crystal",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/ZielonicCrystalBlock.java",
-          "src/main/resources/data/end_mod/loot_table/blocks/zielonic_crystal.json",
-          "src/main/resources/assets/end_mod/models/item/zielonic_crystal.json",
           "src/main/resources/assets/end_mod/blockstates/zielonic_crystal.json",
-          "src/main/resources/assets/end_mod/models/block/zielonic_crystal.json"
+          "src/main/resources/data/end_mod/loot_table/blocks/zielonic_crystal.json",
+          "src/main/resources/assets/end_mod/models/block/zielonic_crystal.json",
+          "src/main/java/net/mcreator/endmod/block/ZielonicCrystalBlock.java",
+          "src/main/resources/assets/end_mod/models/item/zielonic_crystal.json"
         ]
       }
     },
@@ -819,11 +798,11 @@
       "registry_name": "fiolic_crystal",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/fiolic_crystal.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal.json",
           "src/main/resources/assets/end_mod/models/item/fiolic_crystal.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal.json",
           "src/main/resources/assets/end_mod/blockstates/fiolic_crystal.json",
-          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBlock.java"
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBlock.java",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal.json"
         ]
       }
     },
@@ -855,24 +834,6 @@
             "name": "world",
             "type": "world"
           }
-        ]
-      }
-    },
-    {
-      "name": "Goop",
-      "type": "fluid",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "goop",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/end_mod/models/block/goop.json",
-          "src/main/java/net/mcreator/endmod/block/GoopBlock.java",
-          "src/main/resources/assets/end_mod/blockstates/goop.json",
-          "src/main/java/net/mcreator/endmod/item/GoopItem.java",
-          "src/main/resources/assets/end_mod/models/item/goop_bucket.json",
-          "src/main/java/net/mcreator/endmod/fluid/GoopFluid.java",
-          "src/main/java/net/mcreator/endmod/fluid/types/GoopFluidType.java"
         ]
       }
     },
@@ -949,10 +910,10 @@
       "metadata": {
         "has_nbt_structure": true,
         "files": [
-          "src/main/java/net/mcreator/endmod/world/features/CrystalgenFeature.java",
-          "src/main/resources/data/end_mod/worldgen/placed_feature/crystalgen.json",
           "src/main/resources/data/end_mod/neoforge/biome_modifier/crystalgen_biome_modifier.json",
-          "src/main/resources/data/end_mod/worldgen/configured_feature/crystalgen.json"
+          "src/main/resources/data/end_mod/worldgen/configured_feature/crystalgen.json",
+          "src/main/java/net/mcreator/endmod/world/features/CrystalgenFeature.java",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/crystalgen.json"
         ]
       }
     },
@@ -964,10 +925,10 @@
       "registry_name": "small_crystals",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/worldgen/placed_feature/small_crystals.json",
+          "src/main/resources/data/end_mod/worldgen/configured_feature/small_crystals.json",
           "src/main/java/net/mcreator/endmod/world/features/SmallCrystalsFeature.java",
           "src/main/resources/data/end_mod/neoforge/biome_modifier/small_crystals_biome_modifier.json",
-          "src/main/resources/data/end_mod/worldgen/configured_feature/small_crystals.json"
+          "src/main/resources/data/end_mod/worldgen/placed_feature/small_crystals.json"
         ]
       }
     },
@@ -1010,11 +971,11 @@
       "registry_name": "ceravonic_crystal_bricks",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_bricks.json",
-          "src/main/java/net/mcreator/endmod/block/CeravonicCrystalBricksBlock.java",
           "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_bricks.json",
           "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks.json",
-          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_bricks.json"
+          "src/main/java/net/mcreator/endmod/block/CeravonicCrystalBricksBlock.java"
         ]
       },
       "path": "~/bricks"
@@ -1027,11 +988,11 @@
       "registry_name": "zoltic_crystal_bricks",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_bricks.json",
-          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_bricks.json",
-          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_bricks.json",
+          "src/main/java/net/mcreator/endmod/block/ZolticCrystalBricksBlock.java",
           "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks.json",
-          "src/main/java/net/mcreator/endmod/block/ZolticCrystalBricksBlock.java"
+          "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_bricks.json"
         ]
       },
       "path": "~/bricks"
@@ -1044,11 +1005,11 @@
       "registry_name": "zeilonic_crystal_bricks",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_bricks.json",
-          "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_bricks.json",
-          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBricksBlock.java",
           "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_bricks.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_bricks.json"
+          "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_bricks.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_bricks.json",
+          "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_bricks.json",
+          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBricksBlock.java"
         ]
       },
       "path": "~/bricks"
@@ -1061,11 +1022,11 @@
       "registry_name": "fiolic_crystal_bricks",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_bricks.json",
           "src/main/resources/assets/end_mod/models/item/fiolic_crystal_bricks.json",
           "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_bricks.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_bricks.json",
-          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBricksBlock.java"
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBricksBlock.java",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_bricks.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_bricks.json"
         ]
       },
       "path": "~/bricks"
@@ -1130,13 +1091,13 @@
       "registry_name": "ceravonic_crystal_stairs",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/CeravonicCrystalStairsBlock.java",
-          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_stairs.json",
-          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_stairs_outer.json",
-          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_stairs.json",
           "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_stairs_outer.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_stairs.json",
+          "src/main/java/net/mcreator/endmod/block/CeravonicCrystalStairsBlock.java",
           "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_stairs_inner.json",
-          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_stairs.json"
+          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_stairs.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_stairs.json"
         ]
       },
       "path": "~/bricks"
@@ -1149,13 +1110,13 @@
       "registry_name": "zoltic_crystal_stairs",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_stairs.json",
           "src/main/resources/assets/end_mod/models/block/zoltic_crystal_stairs.json",
-          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_stairs_inner.json",
-          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_stairs.json",
           "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_stairs.json",
           "src/main/java/net/mcreator/endmod/block/ZolticCrystalStairsBlock.java",
-          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_stairs_outer.json"
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_stairs_outer.json",
+          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_stairs.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_stairs_inner.json"
         ]
       },
       "path": "~/bricks"
@@ -1169,9 +1130,9 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_stairs_outer.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_stairs.json",
           "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalStairsBlock.java",
           "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_stairs.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_stairs.json",
           "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_stairs.json",
           "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_stairs.json",
           "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_stairs_inner.json"
@@ -1187,13 +1148,13 @@
       "registry_name": "fiolic_crystal_stairs",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_stairs.json",
-          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_stairs.json",
           "src/main/resources/assets/end_mod/models/block/fiolic_crystal_stairs_inner.json",
-          "src/main/java/net/mcreator/endmod/block/FiolicCrystalStairsBlock.java",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_stairs_outer.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_stairs.json",
           "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_stairs.json",
           "src/main/resources/assets/end_mod/models/item/fiolic_crystal_stairs.json",
-          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_stairs_outer.json"
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalStairsBlock.java",
+          "src/main/resources/assets/end_mod/models/block/fiolic_crystal_stairs.json"
         ]
       },
       "path": "~/bricks"
@@ -1232,21 +1193,6 @@
       "registry_name": "chorus_forest_end",
       "metadata": {
         "files": []
-      }
-    },
-    {
-      "name": "Grimble",
-      "type": "livingentity",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "grimble",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/endmod/client/renderer/GrimbleRenderer.java",
-          "src/main/resources/data/end_mod/neoforge/biome_modifier/grimble_biome_modifier.json",
-          "src/main/resources/assets/end_mod/models/item/grimble_spawn_egg.json",
-          "src/main/java/net/mcreator/endmod/entity/GrimbleEntity.java"
-        ]
       }
     },
     {
@@ -1350,9 +1296,9 @@
       "registry_name": "lithuimblock",
       "metadata": {
         "files": [
+          "src/main/resources/assets/end_mod/blockstates/lithuimblock.json",
           "src/main/java/net/mcreator/endmod/block/LithuimblockBlock.java",
           "src/main/resources/data/end_mod/loot_table/blocks/lithuimblock.json",
-          "src/main/resources/assets/end_mod/blockstates/lithuimblock.json",
           "src/main/resources/assets/end_mod/models/block/lithuimblock.json",
           "src/main/resources/assets/end_mod/models/item/lithuimblock.json"
         ]
@@ -1434,14 +1380,14 @@
       "registry_name": "lithuim_ore",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/loot_table/blocks/lithuim_ore.json",
-          "src/main/resources/assets/end_mod/blockstates/lithuim_ore.json",
-          "src/main/resources/assets/end_mod/models/item/lithuim_ore.json",
-          "src/main/java/net/mcreator/endmod/block/LithuimOreBlock.java",
           "src/main/resources/data/end_mod/neoforge/biome_modifier/lithuim_ore_biome_modifier.json",
+          "src/main/resources/assets/end_mod/blockstates/lithuim_ore.json",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/lithuim_ore.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/lithuim_ore.json",
+          "src/main/java/net/mcreator/endmod/block/LithuimOreBlock.java",
           "src/main/resources/data/end_mod/worldgen/configured_feature/lithuim_ore.json",
           "src/main/resources/assets/end_mod/models/block/lithuim_ore.json",
-          "src/main/resources/data/end_mod/worldgen/placed_feature/lithuim_ore.json"
+          "src/main/resources/assets/end_mod/models/item/lithuim_ore.json"
         ]
       }
     },
@@ -1453,14 +1399,14 @@
       "registry_name": "obsidian_lithuim_ore",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/item/obsidian_lithuim_ore.json",
+          "src/main/resources/assets/end_mod/blockstates/obsidian_lithuim_ore.json",
           "src/main/resources/data/end_mod/worldgen/placed_feature/obsidian_lithuim_ore.json",
           "src/main/resources/assets/end_mod/models/block/obsidian_lithuim_ore.json",
-          "src/main/resources/data/end_mod/neoforge/biome_modifier/obsidian_lithuim_ore_biome_modifier.json",
-          "src/main/resources/assets/end_mod/blockstates/obsidian_lithuim_ore.json",
-          "src/main/resources/data/end_mod/worldgen/configured_feature/obsidian_lithuim_ore.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/obsidian_lithuim_ore.json",
           "src/main/java/net/mcreator/endmod/block/ObsidianLithuimOreBlock.java",
-          "src/main/resources/data/end_mod/loot_table/blocks/obsidian_lithuim_ore.json"
+          "src/main/resources/data/end_mod/worldgen/configured_feature/obsidian_lithuim_ore.json",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/obsidian_lithuim_ore_biome_modifier.json",
+          "src/main/resources/assets/end_mod/models/item/obsidian_lithuim_ore.json"
         ]
       }
     },
@@ -1473,12 +1419,12 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks_slab.json",
-          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks_slab_full.json",
-          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_bricks_slab.json",
           "src/main/resources/data/end_mod/loot_table/blocks/ceravonic_crystal_bricks_slab.json",
+          "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks_slab_full.json",
           "src/main/java/net/mcreator/endmod/block/CeravonicCrystalBricksSlabBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_bricks_slab.json",
           "src/main/resources/assets/end_mod/models/block/ceravonic_crystal_bricks_slab_top.json",
-          "src/main/resources/assets/end_mod/blockstates/ceravonic_crystal_bricks_slab.json"
+          "src/main/resources/assets/end_mod/models/item/ceravonic_crystal_bricks_slab.json"
         ]
       },
       "path": "~/bricks"
@@ -1491,13 +1437,13 @@
       "registry_name": "zoltic_crystal_bricks_slab",
       "metadata": {
         "files": [
-          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks_slab_full.json",
+          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_bricks_slab.json",
           "src/main/java/net/mcreator/endmod/block/ZolticCrystalBricksSlabBlock.java",
-          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_bricks_slab.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks_slab.json",
+          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks_slab_full.json",
           "src/main/resources/data/end_mod/loot_table/blocks/zoltic_crystal_bricks_slab.json",
           "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks_slab_top.json",
-          "src/main/resources/assets/end_mod/blockstates/zoltic_crystal_bricks_slab.json",
-          "src/main/resources/assets/end_mod/models/block/zoltic_crystal_bricks_slab.json"
+          "src/main/resources/assets/end_mod/models/item/zoltic_crystal_bricks_slab.json"
         ]
       },
       "path": "~/bricks"
@@ -1510,13 +1456,13 @@
       "registry_name": "zeilonic_crystal_brick_slab",
       "metadata": {
         "files": [
+          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_brick_slab.json",
+          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBrickSlabBlock.java",
+          "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_brick_slab.json",
           "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_brick_slab.json",
           "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_brick_slab_full.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/zeilonic_crystal_brick_slab.json",
-          "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_brick_slab.json",
-          "src/main/java/net/mcreator/endmod/block/ZeilonicCrystalBrickSlabBlock.java",
           "src/main/resources/assets/end_mod/models/block/zeilonic_crystal_brick_slab_top.json",
-          "src/main/resources/assets/end_mod/models/item/zeilonic_crystal_brick_slab.json"
+          "src/main/resources/assets/end_mod/blockstates/zeilonic_crystal_brick_slab.json"
         ]
       },
       "path": "~/bricks"
@@ -1529,12 +1475,12 @@
       "registry_name": "fiolic_crystal_brick_slab",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBrickSlabBlock.java",
+          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_brick_slab.json",
           "src/main/resources/assets/end_mod/models/item/fiolic_crystal_brick_slab.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_brick_slab.json",
+          "src/main/java/net/mcreator/endmod/block/FiolicCrystalBrickSlabBlock.java",
           "src/main/resources/assets/end_mod/models/block/fiolic_crystal_brick_slab.json",
           "src/main/resources/assets/end_mod/models/block/fiolic_crystal_brick_slab_full.json",
-          "src/main/resources/assets/end_mod/blockstates/fiolic_crystal_brick_slab.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/fiolic_crystal_brick_slab.json",
           "src/main/resources/assets/end_mod/models/block/fiolic_crystal_brick_slab_top.json"
         ]
       },
@@ -1630,8 +1576,8 @@
       "registry_name": "laser",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/LaserBlock.java",
           "src/main/resources/assets/end_mod/models/block/laser.json",
+          "src/main/java/net/mcreator/endmod/block/LaserBlock.java",
           "src/main/resources/assets/end_mod/blockstates/laser.json",
           "src/main/resources/data/end_mod/loot_table/blocks/laser.json"
         ]
@@ -1677,8 +1623,8 @@
         "files": [
           "src/main/java/net/mcreator/endmod/block/LaserEmiterBlock.java",
           "src/main/resources/data/end_mod/loot_table/blocks/laser_emiter.json",
-          "src/main/resources/assets/end_mod/models/block/laser_emiter.json",
           "src/main/resources/assets/end_mod/models/item/laser_emiter.json",
+          "src/main/resources/assets/end_mod/models/block/laser_emiter.json",
           "src/main/resources/assets/end_mod/blockstates/laser_emiter.json"
         ]
       }
@@ -1801,11 +1747,11 @@
       "registry_name": "laser_detector",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/loot_table/blocks/laser_detector.json",
           "src/main/java/net/mcreator/endmod/block/LaserDetectorBlock.java",
           "src/main/resources/assets/end_mod/models/block/laser_detector.json",
-          "src/main/resources/assets/end_mod/models/item/laser_detector.json",
-          "src/main/resources/assets/end_mod/blockstates/laser_detector.json"
+          "src/main/resources/data/end_mod/loot_table/blocks/laser_detector.json",
+          "src/main/resources/assets/end_mod/blockstates/laser_detector.json",
+          "src/main/resources/assets/end_mod/models/item/laser_detector.json"
         ]
       }
     },
@@ -1890,8 +1836,8 @@
       "registry_name": "yttrium_crystal",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/item/YttriumCrystalItem.java",
-          "src/main/resources/assets/end_mod/models/item/yttrium_crystal.json"
+          "src/main/resources/assets/end_mod/models/item/yttrium_crystal.json",
+          "src/main/java/net/mcreator/endmod/item/YttriumCrystalItem.java"
         ]
       }
     },
@@ -1903,14 +1849,14 @@
       "registry_name": "yttrium_ore",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/endmod/block/YttriumOreBlock.java",
           "src/main/resources/assets/end_mod/models/block/yttrium_ore.json",
           "src/main/resources/data/end_mod/worldgen/configured_feature/yttrium_ore.json",
+          "src/main/resources/assets/end_mod/models/item/yttrium_ore.json",
           "src/main/resources/data/end_mod/worldgen/placed_feature/yttrium_ore.json",
           "src/main/resources/data/end_mod/loot_table/blocks/yttrium_ore.json",
-          "src/main/resources/assets/end_mod/models/item/yttrium_ore.json",
-          "src/main/resources/data/end_mod/neoforge/biome_modifier/yttrium_ore_biome_modifier.json",
-          "src/main/resources/assets/end_mod/blockstates/yttrium_ore.json"
+          "src/main/resources/assets/end_mod/blockstates/yttrium_ore.json",
+          "src/main/java/net/mcreator/endmod/block/YttriumOreBlock.java",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/yttrium_ore_biome_modifier.json"
         ]
       }
     },
@@ -1946,9 +1892,9 @@
       "registry_name": "yttrium_sand_composite",
       "metadata": {
         "files": [
+          "src/main/resources/assets/end_mod/blockstates/yttrium_sand_composite.json",
           "src/main/java/net/mcreator/endmod/block/YttriumSandCompositeBlock.java",
           "src/main/resources/data/end_mod/loot_table/blocks/yttrium_sand_composite.json",
-          "src/main/resources/assets/end_mod/blockstates/yttrium_sand_composite.json",
           "src/main/resources/assets/end_mod/models/item/yttrium_sand_composite.json",
           "src/main/resources/assets/end_mod/models/block/yttrium_sand_composite.json"
         ]
@@ -1963,10 +1909,10 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/endmod/block/YtrriumGlassBlock.java",
-          "src/main/resources/assets/end_mod/models/item/ytrrium_glass.json",
-          "src/main/resources/assets/end_mod/blockstates/ytrrium_glass.json",
           "src/main/resources/assets/end_mod/models/block/ytrrium_glass.json",
-          "src/main/resources/data/end_mod/loot_table/blocks/ytrrium_glass.json"
+          "src/main/resources/assets/end_mod/blockstates/ytrrium_glass.json",
+          "src/main/resources/data/end_mod/loot_table/blocks/ytrrium_glass.json",
+          "src/main/resources/assets/end_mod/models/item/ytrrium_glass.json"
         ]
       }
     },
@@ -2003,14 +1949,14 @@
       "registry_name": "chorus_bloom",
       "metadata": {
         "files": [
-          "src/main/resources/data/end_mod/loot_table/blocks/chorus_bloom.json",
-          "src/main/resources/assets/end_mod/blockstates/chorus_bloom.json",
-          "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_bloom.json",
           "src/main/resources/data/end_mod/worldgen/configured_feature/chorus_bloom.json",
-          "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_bloom_biome_modifier.json",
+          "src/main/resources/data/end_mod/worldgen/placed_feature/chorus_bloom.json",
+          "src/main/resources/assets/end_mod/blockstates/chorus_bloom.json",
           "src/main/resources/assets/end_mod/models/block/chorus_bloom.json",
-          "src/main/java/net/mcreator/endmod/block/ChorusBloomBlock.java",
-          "src/main/resources/assets/end_mod/models/item/chorus_bloom.json"
+          "src/main/resources/data/end_mod/loot_table/blocks/chorus_bloom.json",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/chorus_bloom_biome_modifier.json",
+          "src/main/resources/assets/end_mod/models/item/chorus_bloom.json",
+          "src/main/java/net/mcreator/endmod/block/ChorusBloomBlock.java"
         ]
       }
     },
@@ -2025,14 +1971,80 @@
           "src/main/resources/data/end_mod/recipe/createy.json"
         ]
       }
+    },
+    {
+      "name": "Grimble",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grimble",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/endmod/client/renderer/GrimbleRenderer.java",
+          "src/main/resources/data/end_mod/neoforge/biome_modifier/grimble_biome_modifier.json",
+          "src/main/java/net/mcreator/endmod/entity/GrimbleEntity.java",
+          "src/main/resources/assets/end_mod/models/item/grimble_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Isbaby",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "isbaby",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "number",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/IsbabyProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ReturnTrue",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "return_true",
+      "metadata": {
+        "dependencies": [],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/endmod/procedures/ReturnTrueProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Goop",
+      "type": "fluid",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "goop",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/end_mod/models/block/goop.json",
+          "src/main/java/net/mcreator/endmod/fluid/GoopFluid.java",
+          "src/main/java/net/mcreator/endmod/fluid/types/GoopFluidType.java",
+          "src/main/resources/assets/end_mod/blockstates/goop.json",
+          "src/main/java/net/mcreator/endmod/block/GoopBlock.java",
+          "src/main/resources/assets/end_mod/models/item/goop_bucket.json",
+          "src/main/java/net/mcreator/endmod/item/GoopItem.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:replaceable": [
-      "~CUSTOM:Laser",
-      "~CUSTOM:Goop"
+      "~CUSTOM:Goop",
+      "~CUSTOM:Laser"
     ],
     "BLOCKS:minecraft:mineable/axe": [
       "~CUSTOM:StrippedChorusWood",
@@ -2085,12 +2097,10 @@
   "language_map": {
     "en_us": {
       "block.end_mod.zeilonic_crystal_block": "Zielonlic Crystal Block",
-      "block.end_mod.goop": "Goop",
       "block.end_mod.chorus_fence_gate": "Chorus Fence Gate",
       "block.end_mod.zoltic_crystal_block": "Zoltic Crystal Block",
       "block.end_mod.chorus_sappling": "Chorus Sappling",
       "block.end_mod.chorus_button": "Chorus Button",
-      "item.end_mod.goop_bucket": "Goop Bucket",
       "block.end_mod.ceravonic_crystal_stairs": "Ceravonic Crystal Brick Stairs",
       "block.end_mod.zeilonic_crystal_stairs": "Zeilonic Crystal Brick Stairs",
       "block.end_mod.chorus_stairs": "Chorus Stairs",
@@ -2103,7 +2113,6 @@
       "biome.end_mod.crystal_plains": "Crystal Plains",
       "block.end_mod.zoltic_crystal_bricks": "Zoltic Crystal Bricks",
       "block.end_mod.zeilonic_crystal_bricks": "Zielonlic Crystal Bricks",
-      "fluid.end_mod.goop": "Goop",
       "block.end_mod.chorus_log": "Chorus Log",
       "block.end_mod.fiolic_crystal_block": "Fiolic Crystal Block",
       "death.attack.disolve.player": "%1$s died whilst trying to escape %2$s",
@@ -2127,9 +2136,6 @@
       "block.end_mod.ceravonic_crystal_bricks": "Ceravonic Crystal Bricks",
       "block.end_mod.fiolic_crystal": "Fiolic Crystal",
       "block.end_mod.chorus_grass": "Chorus Grass",
-      "fluid_type.end_mod.goop": "Goop",
-      "item.end_mod.grimble_spawn_egg": "Grimble Spawn Egg",
-      "entity.end_mod.grimble": "Grimble",
       "item.minecraft.tipped_arrow.effect.bottle_of_goop": "Goopy Arrow",
       "item.minecraft.lingering_potion.effect.bottle_of_goop": "Lingering Bottle Of Goop",
       "item.minecraft.potion.effect.bottle_of_goop": "Bottle Of Goop",
@@ -2155,25 +2161,31 @@
       "block.end_mod.yttrium_ore": "Yttrium Ore",
       "block.end_mod.yttrium_sand_composite": "Yttrium Sand Composite",
       "block.end_mod.ytrrium_glass": "Ytrrium Glass",
-      "block.end_mod.chorus_bloom": "Chorus Bloom"
+      "block.end_mod.chorus_bloom": "Chorus Bloom",
+      "item.end_mod.grimble_spawn_egg": "Grimble Spawn Egg",
+      "entity.end_mod.grimble": "Grimble",
+      "block.end_mod.goop": "Goop",
+      "fluid_type.end_mod.goop": "Goop",
+      "item.end_mod.goop_bucket": "Goop Bucket",
+      "fluid.end_mod.goop": "Goop"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/endmod/mixin/BiomeSourceMixin.java",
-      "src/main/java/net/mcreator/endmod/init/EndModModEndBiomes.java",
-      "src/main/java/net/mcreator/endmod/mixin/ChunkNoiseSamplerMixin.java",
       "src/main/java/net/mcreator/endmod/init/EndModModSurfaceRules.java",
-      "src/main/java/net/mcreator/endmod/endbiomes/WeightedPicker.java",
       "src/main/java/net/mcreator/endmod/mixin/NoiseGeneratorSettingsAccess.java",
-      "src/main/java/net/mcreator/endmod/endbiomes/TheEndBiomeData.java",
-      "src/main/java/net/mcreator/endmod/endbiomes/SamplerHooks.java",
       "src/main/java/net/mcreator/endmod/mixin/TheEndBiomeSourceMixin.java",
-      "src/main/java/net/mcreator/endmod/mixin/ClimateSamplerMixin.java",
-      "src/main/java/net/mcreator/endmod/endbiomes/TheEndBiomes.java",
+      "src/main/java/net/mcreator/endmod/endbiomes/WeightedPicker.java",
+      "src/main/java/net/mcreator/endmod/endbiomes/SamplerHooks.java",
       "src/main/java/net/mcreator/endmod/mixin/NoiseConfigMixin.java",
-      "src/main/java/net/mcreator/endmod/world/features/StructureFeature.java",
+      "src/main/java/net/mcreator/endmod/mixin/ChunkNoiseSamplerMixin.java",
+      "src/main/java/net/mcreator/endmod/endbiomes/TheEndBiomes.java",
+      "src/main/java/net/mcreator/endmod/mixin/ClimateSamplerMixin.java",
+      "src/main/java/net/mcreator/endmod/endbiomes/TheEndBiomeData.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModEndBiomes.java",
       "src/main/java/net/mcreator/endmod/world/features/configurations/StructureFeatureConfiguration.java",
+      "src/main/java/net/mcreator/endmod/world/features/StructureFeature.java",
       "src/main/java/net/mcreator/endmod/init/EndModModFluids.java",
       "src/main/java/net/mcreator/endmod/init/EndModModFluidTypes.java",
       "src/main/java/net/mcreator/endmod/init/EndModModMobEffects.java",
@@ -2184,12 +2196,12 @@
       "src/main/java/net/mcreator/endmod/init/EndModModEntityRenderers.java",
       "src/main/java/net/mcreator/endmod/init/EndModModFeatures.java",
       "src/main/java/net/mcreator/endmod/EndModMod.java",
-      "src/main/resources/end_mod.mixins.json",
       "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/end_mod.mixins.json",
       "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/java/net/mcreator/endmod/init/EndModModTabs.java",
+      "src/main/java/net/mcreator/endmod/init/EndModModModels.java",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/endmod/init/EndModModModels.java"
+      "src/main/java/net/mcreator/endmod/init/EndModModTabs.java"
     ]
   },
   "foldersRoot": {
@@ -2207,7 +2219,7 @@
   },
   "workspaceSettings": {
     "modid": "end_mod",
-    "modName": "Life Death \u0026 Lithium ",
+    "modName": "Enlivened End",
     "version": "1.0.0",
     "author": "shrimpLiquid, MCreator",
     "websiteURL": "https://mcreator.net",

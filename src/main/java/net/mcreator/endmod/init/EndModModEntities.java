@@ -22,9 +22,9 @@ import net.mcreator.endmod.EndModMod;
 public class EndModModEntities {
 	public static final DeferredRegister<EntityType<?>> REGISTRY = DeferredRegister.create(Registries.ENTITY_TYPE, EndModMod.MODID);
 	public static final DeferredHolder<EntityType<?>, EntityType<GrimbleEntity>> GRIMBLE = register("grimble",
-			EntityType.Builder.<GrimbleEntity>of(GrimbleEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+			EntityType.Builder.<GrimbleEntity>of(GrimbleEntity::new, MobCategory.CREATURE).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
-					.sized(1f, 0.9f));
+					.sized(0.7f, 0.5f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities

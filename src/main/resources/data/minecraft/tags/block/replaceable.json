@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "end_mod:laser",
-    "end_mod:goop"
+    "end_mod:goop",
+    "end_mod:laser"
   ]
 }

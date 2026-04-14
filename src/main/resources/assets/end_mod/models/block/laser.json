@@ -3,7 +3,7 @@
   "textures": {
     "all": "end_mod:block/laserbeam",
     "particle": "end_mod:block/laserbeam",
-    "0": "end_mod:block/laserbeam"
+    "0": "end_mod:block/laser"
   },
   "render_type": "cutout"
 }

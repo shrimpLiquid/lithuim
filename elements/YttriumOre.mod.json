@@ -153,7 +153,7 @@
     "generationShape": "TRIANGLE",
     "frequencyPerChunks": 2,
     "frequencyOnChunk": 6,
-    "minGenerateHeight": -51,
-    "maxGenerateHeight": 64
+    "minGenerateHeight": -64,
+    "maxGenerateHeight": 32
   }
 }

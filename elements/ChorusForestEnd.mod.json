@@ -4,7 +4,7 @@
   "definition": {
     "biome": "ChorusForest",
     "generationType": "Highlands",
-    "weight": 7.0,
+    "weight": 1.0,
     "midlands": "Vanilla",
     "barrens": "Vanilla",
     "midlandsWeight": 1.0,

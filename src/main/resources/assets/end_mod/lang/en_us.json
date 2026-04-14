@@ -1,11 +1,9 @@
 {
   "block.end_mod.zeilonic_crystal_block": "Zielonlic Crystal Block",
-  "block.end_mod.goop": "Goop",
   "block.end_mod.chorus_fence_gate": "Chorus Fence Gate",
   "block.end_mod.zoltic_crystal_block": "Zoltic Crystal Block",
   "block.end_mod.chorus_sappling": "Chorus Sappling",
   "block.end_mod.chorus_button": "Chorus Button",
-  "item.end_mod.goop_bucket": "Goop Bucket",
   "block.end_mod.ceravonic_crystal_stairs": "Ceravonic Crystal Brick Stairs",
   "block.end_mod.zeilonic_crystal_stairs": "Zeilonic Crystal Brick Stairs",
   "block.end_mod.chorus_stairs": "Chorus Stairs",
@@ -18,7 +16,6 @@
   "biome.end_mod.crystal_plains": "Crystal Plains",
   "block.end_mod.zoltic_crystal_bricks": "Zoltic Crystal Bricks",
   "block.end_mod.zeilonic_crystal_bricks": "Zielonlic Crystal Bricks",
-  "fluid.end_mod.goop": "Goop",
   "block.end_mod.chorus_log": "Chorus Log",
   "block.end_mod.fiolic_crystal_block": "Fiolic Crystal Block",
   "death.attack.disolve.player": "%1$s died whilst trying to escape %2$s",
@@ -42,9 +39,6 @@
   "block.end_mod.ceravonic_crystal_bricks": "Ceravonic Crystal Bricks",
   "block.end_mod.fiolic_crystal": "Fiolic Crystal",
   "block.end_mod.chorus_grass": "Chorus Grass",
-  "fluid_type.end_mod.goop": "Goop",
-  "item.end_mod.grimble_spawn_egg": "Grimble Spawn Egg",
-  "entity.end_mod.grimble": "Grimble",
   "item.minecraft.tipped_arrow.effect.bottle_of_goop": "Goopy Arrow",
   "item.minecraft.lingering_potion.effect.bottle_of_goop": "Lingering Bottle Of Goop",
   "item.minecraft.potion.effect.bottle_of_goop": "Bottle Of Goop",
@@ -70,5 +64,11 @@
   "block.end_mod.yttrium_ore": "Yttrium Ore",
   "block.end_mod.yttrium_sand_composite": "Yttrium Sand Composite",
   "block.end_mod.ytrrium_glass": "Ytrrium Glass",
-  "block.end_mod.chorus_bloom": "Chorus Bloom"
+  "block.end_mod.chorus_bloom": "Chorus Bloom",
+  "item.end_mod.grimble_spawn_egg": "Grimble Spawn Egg",
+  "entity.end_mod.grimble": "Grimble",
+  "block.end_mod.goop": "Goop",
+  "fluid_type.end_mod.goop": "Goop",
+  "item.end_mod.goop_bucket": "Goop Bucket",
+  "fluid.end_mod.goop": "Goop"
 }

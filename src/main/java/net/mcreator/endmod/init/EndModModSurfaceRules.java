@@ -28,7 +28,7 @@ public class EndModModSurfaceRules {
 			if (chunkGenerator instanceof NoiseBasedChunkGenerator generator) {
 				NoiseGeneratorSettings noiseGeneratorSettings = generator.settings.value();
 				registerSurfaceRules(ResourceLocation.parse("end_mod:chorus_forest"), noiseGeneratorSettings, EndModModBlocks.CHORUS_GRASS.get().defaultBlockState(), Blocks.END_STONE.defaultBlockState());
-				registerSurfaceRules(ResourceLocation.parse("end_mod:crystal_plains"), noiseGeneratorSettings, Blocks.END_STONE.defaultBlockState(), Blocks.END_STONE.defaultBlockState());
+				registerSurfaceRules(ResourceLocation.parse("end_mod:crystal_plains"), noiseGeneratorSettings, Blocks.POLISHED_TUFF.defaultBlockState(), Blocks.END_STONE.defaultBlockState());
 			}
 		}
 	}
